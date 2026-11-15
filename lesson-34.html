@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 34 - Автоматизация звука [Щ] в словах и предложениях</title>
+    <link rel="stylesheet" href="lesson-34.css">
+</head>
+<body>
+
+<div class="content-wrapper">
+    <header class="main-header">
+        <div class="lesson-badge">Урок 34. Автоматизация звука [Щ] в словах и предложениях</div>
+    </header>
+
+<!-- ЗАДАНИЕ 1: Ряды слогов и словосочетаний -->
+<div class="white-card">
+    <h2 class="card-title">Задание 1. Ряды слогов и словосочетаний</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Слушай внимательно, запоминай и повторяй ряды слогов и словосочетаний. Чётко произноси звук <b>[щ]</b>. Нажимай на каждую строчку, когда произнесёшь её без ошибок!
+    </p>
+
+    <!-- Сетка со слогами -->
+    <div class="l34-t1-grid">
+        <!-- Левый столбик -->
+        <div class="l34-t1-col">
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">тща</span>-<span class="l34-t1-shch">тщо</span>-<span class="l34-t1-shch">тщу</span>-<span class="l34-t1-shch">тщи</span></span>
+            </div>
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">тщу</span>-<span class="l34-t1-shch">тщи</span>-<span class="l34-t1-shch">тща</span>-<span class="l34-t1-shch">тщо</span></span>
+            </div>
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">атщ</span>-<span class="l34-t1-shch">отщ</span>-<span class="l34-t1-shch">утщ</span>-<span class="l34-t1-shch">итщ</span></span>
+            </div>
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">утщ</span>-<span class="l34-t1-shch">итщ</span>-<span class="l34-t1-shch">атщ</span>-<span class="l34-t1-shch">отщ</span></span>
+            </div>
+        </div>
+
+        <!-- Правый столбик -->
+        <div class="l34-t1-col">
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">тщо</span>-<span class="l34-t1-shch">тщу</span>-<span class="l34-t1-shch">тщи</span>-<span class="l34-t1-shch">тща</span></span>
+            </div>
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">тщи</span>-<span class="l34-t1-shch">тща</span>-<span class="l34-t1-shch">тщо</span>-<span class="l34-t1-shch">тщу</span></span>
+            </div>
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">отщ</span>-<span class="l34-t1-shch">утщ</span>-<span class="l34-t1-shch">итщ</span>-<span class="l34-t1-shch">атщ</span></span>
+            </div>
+            <div class="l34-t1-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-text"><span class="l34-t1-shch">итщ</span>-<span class="l34-t1-shch">атщ</span>-<span class="l34-t1-shch">отщ</span>-<span class="l34-t1-shch">утщ</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Блок словосочетаний -->
+    <div class="l34-t1-phrases-wrap">
+        <div class="l34-t1-phrases-title">Словосочетания:</div>
+        <div class="l34-t1-phrases-list">
+            <div class="l34-t1-phrase-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-phrase-text"><span class="l34-t1-shch">тще</span>душный щенок</span>
+            </div>
+            <div class="l34-t1-phrase-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-phrase-text"><span class="l34-t1-shch">тща</span>тельная работа</span>
+            </div>
+            <div class="l34-t1-phrase-row" onclick="toggleL34T1Row(this)">
+                <span class="l34-t1-icon">⚪</span>
+                <span class="l34-t1-phrase-text"><span class="l34-t1-shch">тще</span>тные усилия</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Вывод результата и кнопка -->
+    <div id="res-34-1" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task1()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 2: Игра «Кто это? Что он делает?» -->
+<div class="white-card">
+    <h2 class="card-title">Задание 2. Кто это? Что он делает?</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Образуй названия профессий от слов-действий и составь с ними предложения по образцу: <i>Пилить. — Пильщик пилит сухие пни.</i>
+    </p>
+
+    <!-- Список строк с заданиями -->
+    <div class="l34-t2-list">
+        <!-- Строка 1: пилить -->
+        <div class="l34-t2-row">
+            <span class="l34-t2-verb">пилить —</span>
+            <input type="text" class="l34-t2-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Строка 2: стеклить -->
+        <div class="l34-t2-row">
+            <span class="l34-t2-verb">стеклить —</span>
+            <input type="text" class="l34-t2-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Строка 3: носить -->
+        <div class="l34-t2-row">
+            <span class="l34-t2-verb">носить —</span>
+            <input type="text" class="l34-t2-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Строка 4: точить -->
+        <div class="l34-t2-row">
+            <span class="l34-t2-verb">точить —</span>
+            <input type="text" class="l34-t2-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Строка 5: чистить -->
+        <div class="l34-t2-row">
+            <span class="l34-t2-verb">чистить —</span>
+            <input type="text" class="l34-t2-input" placeholder="Напиши предложение...">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-2" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task2()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 3: Игра «Эхо» (образование существительных) -->
+<div class="white-card">
+    <h2 class="card-title">Задание 3. Игра «Эхо»</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Образуй новые слова по образцу: <i>угощать — угощение</i>. Впиши получившиеся слова в поля.
+    </p>
+
+    <!-- Сетка из 4 колонок -->
+    <div class="l34-t3-grid">
+        
+        <!-- Колонка 1 -->
+        <div class="l34-t3-col">
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">угощать —</span>
+                <input type="text" class="l34-t3-input" data-answer="угощение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">посещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="посещение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">извещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="извещение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">освещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="освещение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">замещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="замещение" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Колонка 2 -->
+        <div class="l34-t3-col">
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">восхищать —</span>
+                <input type="text" class="l34-t3-input" data-answer="восхищение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">возмущаться —</span>
+                <input type="text" class="l34-t3-input" data-answer="возмущение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">поглощать —</span>
+                <input type="text" class="l34-t3-input" data-answer="поглощение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">вещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="вещание" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">обещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="обещание" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Колонка 3 -->
+        <div class="l34-t3-col">
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">помещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="помещение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">смущать —</span>
+                <input type="text" class="l34-t3-input" data-answer="смущение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">обобщать —</span>
+                <input type="text" class="l34-t3-input" data-answer="обобщение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">посвящать —</span>
+                <input type="text" class="l34-t3-input" data-answer="посвящение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">очищать(ся) —</span>
+                <input type="text" class="l34-t3-input" data-answer="очищение" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Колонка 4 -->
+        <div class="l34-t3-col">
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">похищать —</span>
+                <input type="text" class="l34-t3-input" data-answer="похищение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">смещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="смещение" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">завещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="завещание" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">совещаться —</span>
+                <input type="text" class="l34-t3-input" data-answer="совещание" placeholder="...">
+            </div>
+            <div class="l34-t3-row">
+                <span class="l34-t3-verb">запрещать —</span>
+                <input type="text" class="l34-t3-input" data-answer="запрещение|запрет" placeholder="...">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-3" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task3()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 4: Игра «Профессии» -->
+<div class="white-card">
+    <h2 class="card-title">Задание 4. Игра «Профессии»</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Однажды Иришке подарили игру «Профессии», но она не знала, кому что нужно для работы. Помоги ей: нажми на инструмент, а затем нажми на нужного специалиста!
+    </p>
+
+    <!-- ВЕРХНЯЯ ЧАСТЬ: Профессии -->
+    <div class="l34-t4-professions">
+        <!-- 1. Каменщик -->
+        <div class="l34-t4-prof-box" data-id="mason" onclick="dropL34T4(this)">
+            <!-- Сначала стоит картинка БЕЗ инструмента, в data-new лежит картинка С инструментом -->
+            <img src="images/lesson_34_4_mason.png" data-new="images/lesson_34_4_mason_new.png" class="l34-t4-prof-img" alt="Каменщик">
+            <div class="l34-t4-prof-name">каменщик</div>
+        </div>
+        <!-- 2. Барабанщик -->
+        <div class="l34-t4-prof-box" data-id="drummer" onclick="dropL34T4(this)">
+            <img src="images/lesson_34_4_drummer.png" data-new="images/lesson_34_4_drummer_new.png" class="l34-t4-prof-img" alt="Барабанщик">
+            <div class="l34-t4-prof-name">барабанщик</div>
+        </div>
+        <!-- 3. Танцовщик -->
+        <div class="l34-t4-prof-box" data-id="dancer" onclick="dropL34T4(this)">
+            <img src="images/lesson_34_4_dancer.png" data-new="images/lesson_34_4_dancer_new.png" class="l34-t4-prof-img" alt="Танцовщик">
+            <div class="l34-t4-prof-name">танцовщик</div>
+        </div>
+        <!-- 4. Крановщик -->
+        <div class="l34-t4-prof-box" data-id="crane_operator" onclick="dropL34T4(this)">
+            <img src="images/lesson_34_4_crane_operator.png" data-new="images/lesson_34_4_crane_operator_new.png" class="l34-t4-prof-img" alt="Крановщик">
+            <div class="l34-t4-prof-name">крановщик</div>
+        </div>
+        <!-- 5. Гонщик -->
+        <div class="l34-t4-prof-box" data-id="racer" onclick="dropL34T4(this)">
+            <img src="images/lesson_34_4_racer.png" data-new="images/lesson_34_4_racer_new.png" class="l34-t4-prof-img" alt="Гонщик">
+            <div class="l34-t4-prof-name">гонщик</div>
+        </div>
+    </div>
+
+    <!-- НИЖНЯЯ ЧАСТЬ: Инструменты -->
+    <div class="l34-t4-tools">
+        <!-- 1. Машина -->
+        <div class="l34-t4-tool-box" data-target="racer" onclick="pickL34T4(this)">
+            <img src="images/lesson_34_4_tool_car.png" class="l34-t4-tool-img" alt="Машина">
+        </div>
+        <!-- 2. Кран -->
+        <div class="l34-t4-tool-box" data-target="crane_operator" onclick="pickL34T4(this)">
+            <img src="images/lesson_34_4_tool_crane.png" class="l34-t4-tool-img" alt="Кран">
+        </div>
+        <!-- 3. Кирпичи -->
+        <div class="l34-t4-tool-box" data-target="mason" onclick="pickL34T4(this)">
+            <img src="images/lesson_34_4_tool_bricks.png" class="l34-t4-tool-img" alt="Кирпичи">
+        </div>
+        <!-- 4. Пуанты -->
+        <div class="l34-t4-tool-box" data-target="dancer" onclick="pickL34T4(this)">
+            <img src="images/lesson_34_4_tool_pointe_shoes.png" class="l34-t4-tool-img" alt="Пуанты">
+        </div>
+        <!-- 5. Барабан -->
+        <div class="l34-t4-tool-box" data-target="drummer" onclick="pickL34T4(this)">
+            <img src="images/lesson_34_4_tool_drum.png" class="l34-t4-tool-img" alt="Барабан">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-4" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task4()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 5: Составь предложения с местоимениями -->
+<div class="white-card">
+    <h2 class="card-title">Задание 5. Составь предложения</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Составь предложения со словосочетаниями и словами <b>я, ты, он, она, мы, вы, они</b>. Представь, что действие происходит сегодня. Пиши в поля нужные окончания.
+    </p>
+
+    <!-- Шапка таблицы с названиями словосочетаний -->
+    <div class="l34-t5-header">
+        <div class="l34-t5-header-pronoun"></div> <!-- Пустая ячейка под местоимения -->
+        <div class="l34-t5-header-title">защищать тщедушного щенка</div>
+        <div class="l34-t5-header-title">защищать пищащего щенка</div>
+    </div>
+
+    <!-- Единый список строк -->
+    <div class="l34-t5-list">
+        
+        <!-- Я -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">я</span>
+            <div class="l34-t5-input-wrap">
+                <span class="l34-t5-prefix">защищаю</span>
+                <input type="text" class="l34-t5-input" data-answer="тщедушного щенка|защищаю тщедушного щенка" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <span class="l34-t5-prefix">защищаю</span>
+                <input type="text" class="l34-t5-input" data-answer="пищащего щенка|защищаю пищащего щенка" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Ты -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">ты</span>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищаешь тщедушного щенка|защищаешь" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищаешь пищащего щенка|защищаешь" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Он -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">он</span>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищает тщедушного щенка|защищает" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищает пищащего щенка|защищает" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Она -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">она</span>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищает тщедушного щенка|защищает" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищает пищащего щенка|защищает" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Мы -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">мы</span>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищаем тщедушного щенка|защищаем" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищаем пищащего щенка|защищаем" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Вы -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">вы</span>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищаете тщедушного щенка|защищаете" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищаете пищащего щенка|защищаете" placeholder="...">
+            </div>
+        </div>
+
+        <!-- Они -->
+        <div class="l34-t5-row">
+            <span class="l34-t5-pronoun">они</span>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищают тщедушного щенка|защищают" placeholder="...">
+            </div>
+            <div class="l34-t5-input-wrap">
+                <input type="text" class="l34-t5-input" data-answer="защищают пищащего щенка|защищают" placeholder="...">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-5" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task5()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 6: Придумай предложения по картинкам -->
+<div class="white-card">
+    <h2 class="card-title">Задание 6. Придумай предложения</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Посмотри на пары картинок. Составь и запиши интересное предложение с этими словами. 
+        Например: <i>Ящик — овощи. В деревянные ящики положили собранные с грядок овощи.</i>
+    </p>
+
+    <!-- Сетка из 2 колонок для карточек -->
+    <div class="l34-t6-grid">
+        
+        <!-- Карточка 1: Щенок — щётка -->
+        <div class="l34-t6-card">
+            <div class="l34-t6-img-box">
+                <img src="images/lesson_32_2_4.jpeg" class="l34-t6-img" alt="Щенок" onerror="this.style.display='none';">
+                <img src="images/lesson_32_2_1.jpeg" class="l34-t6-img" alt="Щётка" onerror="this.style.display='none';">
+            </div>
+            <input type="text" class="l34-t6-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Карточка 2: Ящик — овощи -->
+        <div class="l34-t6-card">
+            <div class="l34-t6-img-box">
+                <img src="images/lesson_33_3_1.jpeg" class="l34-t6-img" alt="Ящик" onerror="this.style.display='none';">
+                <img src="images/lesson_32_2_11.jpeg" class="l34-t6-img" alt="Овощи" onerror="this.style.display='none';">
+            </div>
+            <input type="text" class="l34-t6-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Карточка 3: Пещера — Кощей -->
+        <div class="l34-t6-card">
+            <div class="l34-t6-img-box">
+                <img src="images/lesson_34_6_5.png" class="l34-t6-img" alt="Пещера" onerror="this.style.display='none';">
+                <img src="images/lesson_32_2_7.jpeg" class="l34-t6-img" alt="Кощей" onerror="this.style.display='none';">
+            </div>
+            <input type="text" class="l34-t6-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Карточка 4: Щи — щавель -->
+        <div class="l34-t6-card">
+            <div class="l34-t6-img-box">
+                <img src="images/lesson_34_6_7.png" class="l34-t6-img" alt="Щи" onerror="this.style.display='none';">
+                <img src="images/lesson_32_2_2.jpeg" class="l34-t6-img" alt="Щавель" onerror="this.style.display='none';">
+            </div>
+            <input type="text" class="l34-t6-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Карточка 5: Гонщик — площадка -->
+        <div class="l34-t6-card">
+            <div class="l34-t6-img-box">
+                <img src="images/lesson_34_4_racer_new.png" class="l34-t6-img" alt="Гонщик" onerror="this.style.display='none';">
+                <img src="images/lesson_34_6_10.png" class="l34-t6-img" alt="Площадка" onerror="this.style.display='none';">
+            </div>
+            <input type="text" class="l34-t6-input" placeholder="Напиши предложение...">
+        </div>
+
+        <!-- Карточка 6: Щука — щит -->
+        <div class="l34-t6-card">
+            <div class="l34-t6-img-box">
+                <img src="images/lesson_32_2_3.jpeg" class="l34-t6-img" alt="Щука" onerror="this.style.display='none';">
+                <img src="images/lesson_32_2_5.jpeg" class="l34-t6-img" alt="Щит" onerror="this.style.display='none';">
+            </div>
+            <input type="text" class="l34-t6-input" placeholder="Напиши предложение...">
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-6" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task6()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 7: Игра «Сыщик» (найди и посчитай) -->
+<div class="white-card">
+    <h2 class="card-title">Задание 7. Игра «Сыщик»</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно рассмотри большую картинку. Найди на ней все предметы, которые нарисованы внизу, и посчитай, сколько их. Впиши нужное число под каждой картинкой!
+    </p>
+
+    <!-- Большая картинка-коллаж -->
+    <div class="l34-t7-main-img-box">
+        <img src="images/lesson-34.png" class="l34-t7-main-img" alt="Коллаж с предметами" onerror="this.src='images/lesson_34_7_main.jpg';">
+    </div>
+
+    <!-- Ряд с картинками и полями для ввода -->
+    <div class="l34-t7-items-row">
+        <!-- 1. Гонщик -->
+        <div class="l34-t7-item">
+            <img src="images/lesson_32_2_9.jpeg" class="l34-t7-icon" alt="Гонщик">
+            <input type="number" class="l34-t7-input" data-answer="2" placeholder="?">
+        </div>
+        <!-- 2. Прищепка -->
+        <div class="l34-t7-item">
+            <img src="images/lesson_32_2_12.jpeg" class="l34-t7-icon" alt="Прищепка">
+            <input type="number" class="l34-t7-input" data-answer="4" placeholder="?">
+        </div>
+        <!-- 3. Щи -->
+        <div class="l34-t7-item">
+            <img src="images/lesson_34_6_7.png" class="l34-t7-icon" alt="Щи">
+            <input type="number" class="l34-t7-input" data-answer="2" placeholder="?">
+        </div>
+        <!-- 4. Щенок -->
+        <div class="l34-t7-item">
+            <img src="images/щеночек.png" class="l34-t7-icon" alt="Щенок">
+            <input type="number" class="l34-t7-input" data-answer="2" placeholder="?">
+        </div>
+        <!-- 5. Ящерица -->
+        <div class="l34-t7-item">
+            <img src="images/lesson_32_5_5.jpeg" class="l34-t7-icon" alt="Ящерица">
+            <input type="number" class="l34-t7-input" data-answer="3" placeholder="?">
+        </div>
+        <!-- 6. Ящик -->
+        <div class="l34-t7-item">
+            <img src="images/lesson_32_2_6.jpeg" class="l34-t7-icon" alt="Ящик">
+            <input type="number" class="l34-t7-input" data-answer="4" placeholder="?">
+        </div>
+        <!-- 7. Щавель -->
+        <div class="l34-t7-item">
+            <img src="images/lesson_32_2_2.jpeg" class="l34-t7-icon" alt="Щавель">
+            <input type="number" class="l34-t7-input" data-answer="6" placeholder="?">
+        </div>
+        <!-- 8. Щелкунчик -->
+        <div class="l34-t7-item">
+            <img src="images/щелкунчик.png" class="l34-t7-icon" alt="Щелкунчик">
+            <input type="number" class="l34-t7-input" data-answer="2" placeholder="?">
+        </div>
+        <!-- 9. Пещера -->
+        <div class="l34-t7-item">
+            <img src="images/пещера.png" class="l34-t7-icon" alt="Пещера">
+            <input type="number" class="l34-t7-input" data-answer="1" placeholder="?">
+        </div>
+        <!-- 10. Щётка -->
+        <div class="l34-t7-item">
+            <img src="images/щетка.png" class="l34-t7-icon" alt="Щётка">
+            <input type="number" class="l34-t7-input" data-answer="4" placeholder="?">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-7" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task7()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 8: Подбери картинки к чистоговоркам -->
+<div class="white-card">
+    <h2 class="card-title">Задание 8. Подбери картинки</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Повтори чистоговорки. Нажми на картинку внизу, а затем нажми на подходящую чистоговорку, чтобы соединить их!
+    </p>
+
+    <!-- Список чистоговорок -->
+    <div class="l34-t8-list">
+        <!-- 1 -->
+        <div class="l34-t8-row" data-id="lesch" onclick="dropL34T8(this)">
+            <div class="l34-t8-text"><span class="l34-t8-shch">Ща</span>-<span class="l34-t8-shch">ща</span>-<span class="l34-t8-shch">ща</span> - в речке я поймал леща.</div>
+            <div class="l34-t8-img-slot"></div> <!-- Сюда встанет картинка -->
+        </div>
+        <!-- 2 -->
+        <div class="l34-t8-row" data-id="puppy" onclick="dropL34T8(this)">
+            <div class="l34-t8-text"><span class="l34-t8-shch">Щу</span>-<span class="l34-t8-shch">щу</span>-<span class="l34-t8-shch">щу</span> - в парке я щенка ищу.</div>
+            <div class="l34-t8-img-slot"></div>
+        </div>
+        <!-- 3 -->
+        <div class="l34-t8-row" data-id="toys" onclick="dropL34T8(this)">
+            <div class="l34-t8-text"><span class="l34-t8-shch">Що</span>-<span class="l34-t8-shch">що</span>-<span class="l34-t8-shch">що</span> - мы хотим играть ещё.</div>
+            <div class="l34-t8-img-slot"></div>
+        </div>
+        <!-- 4 -->
+        <div class="l34-t8-row" data-id="sup" onclick="dropL34T8(this)">
+            <div class="l34-t8-text"><span class="l34-t8-shch">Щи</span>-<span class="l34-t8-shch">щи</span>-<span class="l34-t8-shch">щи</span> - наша мама варит щи.</div>
+            <div class="l34-t8-img-slot"></div>
+        </div>
+        <!-- 5 -->
+        <div class="l34-t8-row" data-id="coat" onclick="dropL34T8(this)">
+            <div class="l34-t8-text"><span class="l34-t8-shch">Ще</span>-<span class="l34-t8-shch">ще</span>-<span class="l34-t8-shch">ще</span>-<span class="l34-t8-shch">ще</span> - я пошла гулять в плаще.</div>
+            <div class="l34-t8-img-slot"></div>
+        </div>
+    </div>
+
+    <!-- Картинки внизу -->
+    <div class="l34-t8-pool">
+        <div class="l34-t8-pool-item" data-target="lesch" onclick="pickL34T8(this)">
+            <img src="images/lesson_34_8_fish.png" alt="Рыбак">
+        </div>
+        <div class="l34-t8-pool-item" data-target="sup" onclick="pickL34T8(this)">
+            <img src="images/lesson_34_8_sup.png" alt="Щи">
+        </div>
+        <div class="l34-t8-pool-item" data-target="toys" onclick="pickL34T8(this)">
+            <img src="images/lesson_34_8_toys.png" alt="Игрушки">
+        </div>
+        <div class="l34-t8-pool-item" data-target="coat" onclick="pickL34T8(this)">
+            <img src="images/lesson_34_8_coat.png" alt="Плащ">
+        </div>
+        <div class="l34-t8-pool-item" data-target="puppy" onclick="pickL34T8(this)">
+            <img src="images/lesson_34_8_puppy.png" alt="Щенок">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-8" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task8()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 9: Отгадай загадки -->
+<div class="white-card">
+    <h2 class="card-title">Задание 9. Отгадай загадки</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Прочитай стихотворение-загадку и впиши отгадку в поле под ним.
+    </p>
+
+    <!-- Сетка из 2 колонок для загадок -->
+    <div class="l34-t9-grid">
+        
+        <!-- 1 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                В ящике щипцы и клещи,<br>
+                Нам нужны все эти …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="вещи" placeholder="...">
+        </div>
+
+        <!-- 2 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Жалобно щенок пищит,<br>
+                Тащит он тяжёлый …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="щит" placeholder="...">
+        </div>
+
+        <!-- 3 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Щетинка у чушки,<br>
+                Чепуя у …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="чучки" placeholder="...">
+        </div>
+
+        <!-- 4 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Щуку и леща<br>
+                В роще не …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="сыщешь|сыщеш" placeholder="...">
+        </div>
+
+        <!-- 5 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Мы в обед поели щей,<br>
+                А на ужин двух …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="лещей" placeholder="...">
+        </div>
+
+        <!-- 6 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Хоть ищи, хоть не ищи,<br>
+                Не найдёшь вкуснее …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="щи" placeholder="...">
+        </div>
+
+        <!-- 7 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Ну и тыква! Вот так овощ!<br>
+                Чтоб поднять, нужна мне …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="помощь" placeholder="...">
+        </div>
+
+        <!-- 8 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Мети щёткой чище,<br>
+                Убирай …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="жилище" placeholder="...">
+        </div>
+
+        <!-- 9 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Таракан проник в жилище,<br>
+                Из щелей торчат …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="усищи" placeholder="...">
+        </div>
+
+        <!-- 10 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Волки рыщут,<br>
+                Пищу …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="ищут" placeholder="...">
+        </div>
+
+        <!-- 11 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                В синем небе звёзды блещут,<br>
+                В синем море волны …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="хлещут" placeholder="...">
+        </div>
+
+        <!-- 12 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Щуку я тащу, тащу,<br>
+                Щуку я не …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="упущу" placeholder="...">
+        </div>
+
+        <!-- 13 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                У меня пропал носок,<br>
+                Утащил его …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="щенок" placeholder="...">
+        </div>
+
+        <!-- 14 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                И сейчас же щётки, щётки,<br>
+                Затрещали, как …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="трещотки" placeholder="...">
+        </div>
+
+        <!-- 15 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Щебетал щегол и щёлкал,<br>
+                Раздувал как шарик …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="щёки|щеки" placeholder="...">
+        </div>
+
+        <!-- 16 -->
+        <div class="l34-t9-card">
+            <div class="l34-t9-riddle">
+                Вышла курочка гулять<br>
+                Свежей травки …
+            </div>
+            <input type="text" class="l34-t9-input" data-answer="пощипать" placeholder="...">
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-34-9" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL34Task9()">Проверить</button>
+    </div>
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+<script src="lesson-34.js"></script>
+</body>
+</html>

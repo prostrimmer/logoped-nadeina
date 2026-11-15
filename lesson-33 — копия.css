@@ -1,0 +1,548 @@
+/* ОБЩИЕ СТИЛИ СТРАНИЦЫ */
+body {
+    margin: 0;                  /* Убираем внешние отступы */
+    padding: 0;                 /* Убираем внутренние отступы по умолчанию */
+    background-color: #99dfff;  /* Основной светло-голубой фон страницы */
+    font-family: 'Comic Sans MS', sans-serif; /* Детский шрифт, используемый во всех уроках */
+}
+
+.content-wrapper { 
+    padding: 15px 10px;         /* Отступы вокруг всего контента */
+}
+
+.main-header { 
+    text-align: center;         /* Центрирование шапки урока */
+}
+
+.lesson-badge {
+    display: inline-block;      /* Плашка отображается как блочный элемент в строке */
+    background: #fff9c4;        /* Светло-жёлтый фон плашки заголовка урока */
+    padding: 8px 30px;          /* Внутренние отступы плашки */
+    border-radius: 15px;        /* Скругление углов плашки */
+    color: #ff6d00;             /* Ярко-оранжевый цвет текста */
+    font-weight: bold;          /* Жирное начертание текста */
+    font-size: 1.6em;           /* Размер шрифта заголовка урока */
+    margin-bottom: 15px;        /* Отступ снизу от плашки */
+    box-shadow: 0 4px 0 #ffd600; /* Тень под плашкой для объёма */
+}
+
+.white-card {
+    background: #f0faff;        /* Светлый голубовато-белый фон карточки задания */
+    border: 6px solid #ffd600;  /* Толстая жёлтая рамка вокруг карточки */
+    border-radius: 30px;        /* Большое скругление углов карточки */
+    padding: 15px 25px;         /* Внутренние отступы внутри карточки */
+    max-width: 750px;           /* Максимальная ширина карточки */
+    margin: 0 auto 20px;        /* Центрирование и отступ между карточками */
+    box-shadow: 0 10px 0 rgba(0,0,0,0.05); /* Лёгкая тень под карточкой */
+}
+
+.card-title {
+    color: #ff7043;             /* Оранжевый цвет заголовка задания */
+    text-align: center;         /* Центрирование заголовка */
+    font-size: 1.8em;           /* Размер шрифта заголовка */
+    margin: 0 0 10px 0;         /* Отступы вокруг заголовка */
+}
+
+.yellow-divider {
+    height: 4px;                /* Высота разделительной линии */
+    background-color: #ffd600;  /* Жёлтый цвет разделителя */
+    margin-bottom: 20px;        /* Отступ снизу от линии */
+}
+
+.card-instruction {
+    font-size: 1.25rem;         /* Размер текста инструкции */
+    color: #2c3e50;             /* Тёмно-синий цвет текста инструкции */
+    text-align: left;         /* Центрирование инструкции */
+    margin: 15px 0 25px 0;      /* Отступы сверху и снизу */
+    line-height: 1.2;           /* Межстрочный интервал для удобства чтения */
+}
+
+/* СТИЛИ ДЛЯ ЦЕНТРИРОВАНИЯ И ОФОРМЛЕНИЯ КНОПКИ ПРОВЕРКИ */
+
+.btn-box {
+    display: flex;                                              /* Включаем флекс-контейнер для кнопки */
+    justify-content: center;                                    /* Центрируем кнопку строго по горизонтали */
+    margin-top: 0px;                                           /* Добавляем отступ сверху от задания до кнопки */
+}
+
+.orange-check-btn {
+    background: linear-gradient(to bottom, #ff9244, #f57c00);   /* Создаем оранжевый градиент как на макете */
+    color: #ffffff;                                             /* Устанавливаем белый цвет текста */
+    font-family: 'Comic Sans MS', sans-serif;                   /* Поддерживаем единый детский шрифт */
+    font-size: 1.5em;                                           /* Устанавливаем крупный, читаемый размер шрифта */
+    font-weight: bold;                                          /* Делаем текст жирным */
+    padding: 12px 60px;                                         /* Задаем внутренние отступы для вытянутой формы */
+    border: none;                                               /* Убираем стандартную браузерную рамку */
+    border-radius: 40px;                                        /* Делаем края сильно скругленными (овальными) */
+    box-shadow: 0 6px 0 #d84315;                                /* Добавляем темный "объем" под кнопкой */
+    cursor: pointer;                                            /* Меняем курсор на палец при наведении */
+    transition: all 0.2s ease;                                  /* Плавная анимация при нажатии */
+}
+
+.orange-check-btn:hover {
+    transform: translateY(-2px);                                /* Легкое приподнятие кнопки при наведении */
+    box-shadow: 0 8px 0 #d84315;                                /* Увеличение тени для эффекта парения */
+}
+
+.orange-check-btn:active {
+    transform: translateY(4px);                                 /* Кнопка "вдавливается" при клике */
+    box-shadow: 0 2px 0 #d84315;                                /* Тень уменьшается при нажатии */
+}
+
+.result-text {
+    text-align: center;                                         /* Центрируем текст результата над кнопкой */
+    font-size: 1.3em;                                           /* Размер шрифта сообщения об успехе */
+    margin: 15px 0;                                             /* Вертикальные отступы для текста */
+    min-height: 1.5em;                                          /* Резервируем место, чтобы контент не прыгал */
+}
+
+/* КНОПКИ */
+.btn-box { display: flex; justify-content: center; }
+.orange-check-btn {
+    background: linear-gradient(to bottom, #ff9244, #f57c00);
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 12px 60px;
+    border: none;
+    border-radius: 40px;
+    box-shadow: 0 6px 0 #d84315;
+    cursor: pointer;
+}
+
+
+/* НАЧАЛО ОСНОВНОГО БЛОКА CSS */
+
+/* ========================================================= */
+/* ЗАДАНИЕ 1: Ряды слогов и словосочетаний */
+/* ========================================================= */
+
+/* Сетка для слогов (2 колонки) */
+.l34-t1-grid {
+    display: grid;                                    /* Включаем Grid-раскладку */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Две равные колонки */
+    gap: 14px;                                        /* Отступ между колонками */
+    margin-top: 15px;                                 /* Отступ сверху */
+    margin-bottom: 20px;                              /* Отступ снизу */
+    width: 100%;                                      /* На всю ширину */
+    box-sizing: border-box;                           /* Учитываем рамки */
+}
+
+/* Вертикальная колонка со слогами */
+.l34-t1-col {
+    display: flex;                                    /* Включаем Flexbox */
+    flex-direction: column;                           /* Элементы вертикально */
+    gap: 10px;                                        /* Отступ между строками */
+    min-width: 0;                                     /* Защита от переполнения */
+}
+
+/* Строка со слогами */
+.l34-t1-row {
+    background: #ffffff;                              /* Белый фон */
+    border: 2px solid #b3e5fc;                        /* Голубая рамка */
+    border-radius: 12px;                              /* Скругление углов */
+    padding: 10px 14px;                               /* Внутренние отступы */
+    display: flex;                                    /* Flexbox для содержимого */
+    align-items: center;                              /* Центрирование по вертикали */
+    gap: 10px;                                        /* Расстояние между иконкой и текстом */
+    box-sizing: border-box;                           /* Учитываем рамки */
+    cursor: pointer;                                  /* Курсор-указатель */
+    user-select: none;                                /* Запрет выделения текста */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);        /* Легкая тень */
+    transition: all 0.2s ease;                        /* Плавная анимация */
+}
+
+/* Наведение на строку со слогами */
+.l34-t1-row:hover {
+    background-color: #e1f5fe;                        /* Голубая подсветка */
+    border-color: #2980b9;                            /* Синяя рамка */
+    transform: translateY(-1px);                      /* Легкий подъем */
+}
+
+/* Иконка-кружок */
+.l34-t1-icon {
+    font-size: 1.2rem;                                /* Размер иконки */
+    flex-shrink: 0;                                   /* Запрет сжатия */
+}
+
+/* Текст слогов */
+.l34-t1-text {
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 1.15rem;                               /* Размер шрифта */
+    color: #2c3e50;                                   /* Темно-синий цвет */
+    line-height: 1.3;                                 /* Межстрочный интервал */
+    white-space: nowrap;                              /* Запрет переноса */
+}
+
+/* Оранжевый акцент на слогах с [щ] */
+.l34-t1-shch {
+    color: #e67e22;                                   /* Оранжевый цвет */
+    font-weight: bold;                                /* Жирный шрифт */
+}
+
+/* Состояние "прочитано" (зеленый) */
+.l34-t1-row.read,
+.l34-t1-phrase-row.read {
+    background-color: #d4edda !important;             /* Зеленый фон */
+    border-color: #27ae60 !important;                 /* Зеленая рамка */
+    color: #155724 !important;                        /* Темно-зеленый текст */
+    box-shadow: 0 2px 6px rgba(39, 174, 96, 0.15);    /* Зеленое свечение */
+}
+
+/* Блок словосочетаний */
+.l34-t1-phrases-wrap {
+    background: #ffffff;                              /* Белый фон */
+    border: 2px dashed #ffd600;                       /* Желтая пунктирная рамка */
+    border-radius: 16px;                              /* Скругление углов */
+    padding: 12px 15px;                               /* Внутренние отступы */
+    margin-bottom: 20px;                              /* Отступ снизу */
+    box-sizing: border-box;                           /* Учитываем рамки */
+}
+
+/* Заголовок "Словосочетания" */
+.l34-t1-phrases-title {
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 1.1rem;                                /* Размер шрифта */
+    font-weight: bold;                                /* Жирный шрифт */
+    color: #ff6d00;                                   /* Оранжевый цвет */
+    margin-bottom: 10px;                              /* Отступ снизу */
+}
+
+/* Список словосочетаний */
+.l34-t1-phrases-list {
+    display: flex;                                    /* Flexbox */
+    flex-direction: column;                           /* Вертикальный список */
+    gap: 8px;                                         /* Отступ между строками */
+}
+
+/* Строка со словосочетанием */
+.l34-t1-phrase-row {
+    background: #f0faff;                              /* Светло-голубой фон */
+    border: 2px solid #b3e5fc;                        /* Голубая рамка */
+    border-radius: 10px;                              /* Скругление углов */
+    padding: 8px 12px;                                /* Внутренние отступы */
+    display: flex;                                    /* Flexbox */
+    align-items: center;                              /* Центрирование по вертикали */
+    gap: 10px;                                        /* Расстояние между элементами */
+    cursor: pointer;                                  /* Курсор-указатель */
+    user-select: none;                                /* Запрет выделения */
+    transition: all 0.2s ease;                        /* Плавная анимация */
+}
+
+/* Наведение на словосочетание */
+.l34-t1-phrase-row:hover {
+    background-color: #e1f5fe;                        /* Голубая подсветка */
+    border-color: #2980b9;                            /* Синяя рамка */
+}
+
+/* Текст словосочетания */
+.l34-t1-phrase-text {
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 1.1rem;                                /* Размер шрифта */
+    color: #2c3e50;                                   /* Темно-синий цвет */
+    font-weight: bold;                                /* Жирный шрифт */
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 650px) {
+    .l34-t1-grid {
+        grid-template-columns: 1fr;                   /* Одна колонка на телефонах */
+        gap: 10px;                                    /* Компактный отступ */
+    }
+    .l34-t1-row {
+        padding: 8px 10px;                            /* Меньшие отступы */
+    }
+    .l34-t1-text {
+        font-size: 1.05rem;                           /* Меньший шрифт */
+    }
+}
+
+/* ========================================================= */
+/* ЗАДАНИЕ 2: Кто это? Что он делает? */
+/* ========================================================= */
+
+/* Общий контейнер списка */
+.l34-t2-list {
+    display: flex;                                    /* Включаем Flexbox */
+    flex-direction: column;                           /* Строки друг под другом */
+    gap: 12px;                                        /* Отступ между строками */
+    margin-top: 15px;                                 /* Отступ сверху */
+    margin-bottom: 20px;                              /* Отступ снизу */
+}
+
+/* Отдельная строка с заданием */
+.l34-t2-row {
+    background: #ffffff;                              /* Белый фон */
+    border: 2px solid #b3e5fc;                        /* Голубая рамка */
+    border-radius: 12px;                              /* Скругление углов */
+    padding: 10px 14px;                               /* Внутренние отступы */
+    display: flex;                                    /* Flexbox */
+    align-items: center;                              /* Центрирование по вертикали */
+    gap: 12px;                                        /* Расстояние между словом и полем */
+    box-sizing: border-box;                           /* Учитываем рамки */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);        /* Легкая тень */
+}
+
+/* Исходный глагол слева */
+.l34-t2-verb {
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 1.15rem;                               /* Размер шрифта */
+    font-weight: bold;                                /* Жирный шрифт */
+    color: #e67e22;                                   /* Оранжевый акцент */
+    min-width: 90px;                                  /* Фиксированная ширина */
+    white-space: nowrap;                              /* Запрет переноса */
+    flex-shrink: 0;                                   /* Не сжимать */
+}
+
+/* Поле ввода предложения */
+.l34-t2-input {
+    flex: 1;                                          /* Растягиваем на доступное место */
+    min-width: 0;                                     /* Защита от переполнения */
+    border: 2px solid #3498db;                        /* Синяя рамка */
+    border-radius: 8px;                               /* Скругление */
+    padding: 8px 12px;                                /* Внутренние отступы */
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 1rem;                                  /* Размер шрифта */
+    font-weight: bold;                                /* Жирный шрифт */
+    color: #2980b9;                                   /* Синий цвет текста */
+    outline: none;                                    /* Убираем стандартную обводку */
+    box-sizing: border-box;                           /* Учитываем рамки */
+    transition: all 0.2s ease;                        /* Плавная анимация */
+}
+
+/* Фокус на поле ввода */
+.l34-t2-input:focus {
+    border-color: #2980b9;                            /* Темно-синяя рамка */
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.35);     /* Неоновое свечение */
+    background-color: #f0f9ff;                        /* Голубой фон */
+}
+
+/* Заполненное поле (зеленый) */
+.l34-t2-input.filled {
+    border-color: #27ae60 !important;                 /* Зеленая рамка */
+    background-color: #d4edda !important;             /* Зеленый фон */
+    color: #155724 !important;                        /* Темно-зеленый текст */
+}
+
+/* Пустое поле при проверке (красный) */
+.l34-t2-input.empty {
+    border-color: #e74c3c !important;                 /* Красная рамка */
+    background-color: #f8d7da !important;             /* Красный фон */
+    color: #721c24 !important;                        /* Темно-красный текст */
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 600px) {
+    .l34-t2-row {
+        flex-direction: column;                       /* Элементы друг под другом */
+        align-items: stretch;                         /* Растягиваем по ширине */
+        gap: 8px;                                     /* Компактный отступ */
+    }
+    .l34-t2-verb {
+        text-align: center;                           /* Центрирование текста */
+        min-width: auto;                              /* Снимаем фиксированную ширину */
+    }
+}
+
+/* ========================================================= */
+/* ЗАДАНИЕ 3: Игра «Эхо» */
+/* ========================================================= */
+
+/* Сетка из 4 колонок */
+.l34-t3-grid {
+    display: grid;                                    /* Включаем Grid-раскладку */
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 одинаковые колонки */
+    gap: 12px;                                        /* Отступ между колонками */
+    margin-top: 15px;                                 /* Отступ сверху */
+    margin-bottom: 20px;                              /* Отступ снизу */
+    width: 100%;                                      /* На всю ширину */
+    box-sizing: border-box;                           /* Учитываем рамки */
+}
+
+/* Вертикальная колонка */
+.l34-t3-col {
+    display: flex;                                    /* Flexbox */
+    flex-direction: column;                           /* Элементы друг под другом */
+    gap: 10px;                                        /* Отступ между строками */
+    min-width: 0;                                     /* Защита от переполнения */
+}
+
+/* Отдельная строка */
+.l34-t3-row {
+    background: #ffffff;                              /* Белый фон */
+    border: 2px solid #b3e5fc;                        /* Голубая рамка */
+    border-radius: 10px;                              /* Скругление */
+    padding: 6px 10px;                                /* Внутренние отступы */
+    display: flex;                                    /* Flexbox */
+    flex-direction: column;                           /* Глагол сверху, поле снизу */
+    gap: 4px;                                         /* Отступ между глаголом и полем */
+    box-sizing: border-box;                           /* Учитываем рамки */
+}
+
+/* Исходный глагол */
+.l34-t3-verb {
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 0.95rem;                               /* Размер шрифта */
+    font-weight: bold;                                /* Жирный шрифт */
+    color: #e67e22;                                   /* Оранжевый акцент */
+    white-space: nowrap;                              /* Запрет переноса */
+}
+
+/* Поле ввода */
+.l34-t3-input {
+    width: 100%;                                      /* На всю ширину */
+    min-width: 0;                                     /* Защита от распирания */
+    border: 2px solid #3498db;                        /* Синяя рамка */
+    border-radius: 6px;                               /* Скругление */
+    padding: 6px 8px;                                 /* Внутренние отступы */
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 0.95rem;                               /* Размер шрифта */
+    font-weight: bold;                                /* Жирный шрифт */
+    color: #2980b9;                                   /* Синий текст */
+    outline: none;                                    /* Без обводки */
+    box-sizing: border-box;                           /* Учитываем рамки */
+    transition: all 0.2s ease;                        /* Плавная анимация */
+}
+
+/* Фокус на поле */
+.l34-t3-input:focus {
+    border-color: #2980b9;                            /* Темно-синяя рамка */
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.35);     /* Неоновое свечение */
+    background-color: #f0f9ff;                        /* Голубой фон */
+}
+
+/* Правильный ответ (зеленый) */
+.l34-t3-input.correct {
+    border-color: #27ae60 !important;                 /* Зеленая рамка */
+    background-color: #d4edda !important;             /* Зеленый фон */
+    color: #155724 !important;                        /* Темно-зеленый текст */
+}
+
+/* Ошибка или пустое поле (красный) */
+.l34-t3-input.wrong {
+    border-color: #e74c3c !important;                 /* Красная рамка */
+    background-color: #f8d7da !important;             /* Красный фон */
+    color: #721c24 !important;                        /* Темно-красный текст */
+}
+
+/* Адаптивность (2 колонки на планшетах) */
+@media (max-width: 750px) {
+    .l34-t3-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 колонки */
+    }
+}
+
+/* Адаптивность (1 колонка на телефонах) */
+@media (max-width: 480px) {
+    .l34-t3-grid {
+        grid-template-columns: 1fr;                   /* 1 колонка */
+    }
+}
+
+/* ========================================================= */
+/* ЗАДАНИЕ 4: Профессии (Drag-and-Drop) */
+/* ========================================================= */
+
+/* Верхний ряд с профессиями */
+.l34-t4-professions {
+    display: flex;                                    /* Flexbox */
+    justify-content: space-between;                   /* Равномерно по ширине */
+    gap: 10px;                                        /* Отступ между карточками */
+    margin-top: 15px;                                 /* Отступ сверху */
+    margin-bottom: 30px;                              /* Отступ снизу до инструментов */
+}
+
+/* Карточка профессии */
+.l34-t4-prof-box {
+    flex: 1;                                          /* Растягиваем на равные части */
+    background: #ffffff;                              /* Белый фон */
+    border: 3px dashed #b3e5fc;                       /* Пунктирная голубая рамка (зона сброса) */
+    border-radius: 12px;                              /* Скругление */
+    padding: 10px 5px;                                /* Внутренние отступы */
+    display: flex;                                    /* Flexbox */
+    flex-direction: column;                           /* Картинка над названием */
+    align-items: center;                              /* Центрирование */
+    gap: 8px;                                         /* Отступ */
+    transition: all 0.2s ease;                        /* Плавная анимация */
+}
+
+/* Подсветка при наведении инструмента */
+.l34-t4-prof-box.drag-over {
+    border-color: #ffd600;                            /* Жёлтая рамка */
+    background-color: #fff9c4;                        /* Жёлтый фон */
+    transform: scale(1.05);                           /* Легкое увеличение */
+}
+
+/* Картинка профессии */
+.l34-t4-prof-img {
+    width: 100%;                                      /* На всю ширину */
+    height: 100px;                                    /* Фиксированная высота */
+    object-fit: contain;                              /* Пропорции */
+}
+
+/* Название профессии */
+.l34-t4-prof-name {
+    font-family: 'Comic Sans MS', sans-serif;         /* Детский шрифт */
+    font-size: 1rem;                                  /* Размер шрифта */
+    font-weight: bold;                                /* Жирный шрифт */
+    color: #e67e22;                                   /* Оранжевый цвет */
+    text-align: center;                               /* По центру */
+}
+
+/* Нижний ряд с инструментами */
+.l34-t4-tools {
+    display: flex;                                    /* Flexbox */
+    justify-content: space-between;                   /* Равномерно по ширине */
+    gap: 10px;                                        /* Отступ */
+    margin-bottom: 20px;                              /* Отступ снизу */
+    min-height: 110px;                                /* Резервируем место */
+}
+
+/* Карточка инструмента */
+.l34-t4-tool-box {
+    flex: 1;                                          /* Равные части */
+    background: #f0faff;                              /* Светло-голубой фон */
+    border: 2px solid #3498db;                        /* Синяя рамка */
+    border-radius: 12px;                              /* Скругление */
+    padding: 10px;                                    /* Внутренние отступы */
+    display: flex;                                    /* Flexbox */
+    align-items: center;                              /* Центрирование */
+    justify-content: center;                          /* Центрирование */
+    cursor: grab;                                     /* Курсор "захвата" */
+    box-shadow: 0 4px 0 #b3e5fc;                      /* Объемная тень */
+    transition: all 0.2s ease;                        /* Плавная анимация */
+}
+
+/* Состояние при перетаскивании */
+.l34-t4-tool-box:active {
+    cursor: grabbing;                                 /* Курсор "тащим" */
+    transform: translateY(2px);                       /* Вдавливание */
+    box-shadow: 0 2px 0 #b3e5fc;                      /* Уменьшение тени */
+}
+
+/* Скрытый инструмент (когда перетащили правильно) */
+.l34-t4-tool-box.matched {
+    opacity: 0;                                       /* Прозрачность */
+    pointer-events: none;                             /* Отключаем клики */
+    visibility: hidden;                               /* Убираем из сетки */
+}
+
+/* Картинка инструмента */
+.l34-t4-tool-img {
+    width: 100%;                                      /* На всю ширину */
+    height: 80px;                                     /* Фиксированная высота */
+    object-fit: contain;                              /* Пропорции */
+    pointer-events: none;                             /* Чтобы перетаскивался весь блок */
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 650px) {
+    .l34-t4-professions, .l34-t4-tools {
+        flex-wrap: wrap;                              /* Перенос на новые строки */
+        justify-content: center;                      /* По центру */
+    }
+    .l34-t4-prof-box, .l34-t4-tool-box {
+        flex: 0 0 30%;                                /* По 3 в ряд */
+    }
+}
+
