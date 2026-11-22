@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 35 - Автоматизация звука [Щ] </title>
+    <link rel="stylesheet" href="lesson-35.css">
+</head>
+<body>
+
+<div class="content-wrapper">
+    <header class="main-header">
+        <div class="lesson-badge">Урок 35. Автоматизация звука [Щ] </div>
+    </header>
+
+<!-- =========================================================
+     ЗАДАНИЕ №1: ПРОИЗНЕСИ СЛОГИ СО ЗВУКОМ [Щ]
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 1. Произнеси слоги</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Чётко произноси звук <b>[щ]</b>. Прочитай каждую цепочку слогов слева направо и нажимай на строчку, когда произнесёшь её чисто и без ошибок!
+    </p>
+
+    <!-- Контейнер со строками слогов -->
+    <div class="l35-t1-list">
+
+        <!-- Строка 1 -->
+        <div class="l35-t1-row" onclick="toggleL35T1Row(this)">
+            <span class="l35-t1-icon">⚪</span>
+            <div class="l35-t1-chain">
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>АК</span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>ОК</span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>УК</span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>ЕК</span>
+            </div>
+        </div>
+
+        <!-- Строка 2 -->
+        <div class="l35-t1-row" onclick="toggleL35T1Row(this)">
+            <span class="l35-t1-icon">⚪</span>
+            <div class="l35-t1-chain">
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>ЕМ</span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>АМ</span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>ОМ</span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable"><b class="l35-t1-shch">Щ</b>ИМ</span>
+            </div>
+        </div>
+
+        <!-- Строка 3 -->
+        <div class="l35-t1-row" onclick="toggleL35T1Row(this)">
+            <span class="l35-t1-icon">⚪</span>
+            <div class="l35-t1-chain">
+                <span class="l35-t1-syllable">КО<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">КУ<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">КА<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">КЕ<b class="l35-t1-shch">Щ</b></span>
+            </div>
+        </div>
+
+        <!-- Строка 4 -->
+        <div class="l35-t1-row" onclick="toggleL35T1Row(this)">
+            <span class="l35-t1-icon">⚪</span>
+            <div class="l35-t1-chain">
+                <span class="l35-t1-syllable">МЕ<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">МУ<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">МА<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">МО<b class="l35-t1-shch">Щ</b></span>
+            </div>
+        </div>
+ 
+         <!-- Строка 5 -->
+        <div class="l35-t1-row" onclick="toggleL35T1Row(this)">
+            <span class="l35-t1-icon">⚪</span>
+            <div class="l35-t1-chain">
+                <span class="l35-t1-syllable">БО<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">ВЕ<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">ДО<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">БЕ<b class="l35-t1-shch">Щ</b></span>
+            </div>
+        </div>
+
+        <!-- Строка 6 -->
+        <div class="l35-t1-row" onclick="toggleL35T1Row(this)">
+            <span class="l35-t1-icon">⚪</span>
+            <div class="l35-t1-chain">
+                <span class="l35-t1-syllable">РЕ<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">РУ<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">СО<b class="l35-t1-shch">Щ</b></span>
+                <span class="l35-t1-dash">—</span>
+                <span class="l35-t1-syllable">СЫ<b class="l35-t1-shch">Щ</b></span>
+            </div>
+        </div>
+        
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-1" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task1()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №2: НАЗОВИ ПРЕДМЕТЫ СО ЗВУКОМ [Щ] (МАТРИЦА 3x4)
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 2. Назови предметы со звуком [Щ']</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно рассмотри картинки. Назови и выбери нажатием только те предметы, в названии которых слышится звук <b>[щ']</b>!
+    </p>
+
+    <!-- Матрица 3х4 (3 ряда по 4 карточки) -->
+    <div class="l35-t2-grid">
+
+        <!-- 1. Ящик -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_2_6.jpeg" class="l35-t2-img" alt="Ящик" onerror="this.onerror=null; this.src='images/ящик.jpg';">
+            </div>
+        </div>
+
+        <!-- 2. Щётка -->
+        <div class="l35-t2-card" data-correct="false" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/чебурашка.png" class="l35-t2-img" alt="Щётка" onerror="this.onerror=null; this.src='images/щётка.jpg';">
+            </div>
+        </div>
+
+        <!-- 3. Окунь (без звука [щ']) -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_5_1.jpeg" class="l35-t2-img" alt="Лещ" onerror="this.onerror=null; this.src='images/рыба.png';">
+            </div>
+        </div>
+
+        <!-- 4. Щенок -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/щеночек.png" class="l35-t2-img" alt="Щенок" onerror="this.onerror=null; this.src='images/щенок.jpg';">
+            </div>
+        </div>
+
+        <!-- 5. Щит -->
+        <div class="l35-t2-card" data-correct="false" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/саранча.png" class="l35-t2-img" alt="Щит" onerror="this.onerror=null; this.src='images/щит.jpg';">
+            </div>
+        </div>
+
+        <!-- 6. Плащ -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/плащ.png" class="l35-t2-img" alt="Плащ" onerror="this.onerror=null; this.src='images/плащ.jpg';">
+            </div>
+        </div>
+
+        <!-- 7. Клещ -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/клещ.png" class="l35-t2-img" alt="Клещ" onerror="this.onerror=null; this.src='images/клещ.jpg';">
+            </div>
+        </div>
+
+        <!-- 8. Ящерица -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_5_5.jpeg" class="l35-t2-img" alt="Ящерица" onerror="this.onerror=null; this.src='images/ящерица.jpg';">
+            </div>
+        </div>
+
+        <!-- 9. Щавель -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_2_2.jpeg" class="l35-t2-img" alt="Щавель" onerror="this.onerror=null; this.src='images/щавель.jpg';">
+            </div>
+        </div>
+
+        <!-- 10. Клещи -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/клещи.png" class="l35-t2-img" alt="Клещи" onerror="this.onerror=null; this.src='images/клещи.jpg';">
+            </div>
+        </div>
+
+        <!-- 11. Щука -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_2_3.jpeg" class="l35-t2-img" alt="Щука" onerror="this.onerror=null; this.src='images/щука.jpg';">
+            </div>
+        </div>
+
+        <!-- 12. Овощи -->
+        <div class="l35-t2-card" data-correct="false" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/чемодан.png" class="l35-t2-img" alt="Овощи" onerror="this.onerror=null; this.src='images/овощи.jpg';">
+            </div>
+        </div>
+
+                <!-- 2. Щётка -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/щетка.png" class="l35-t2-img" alt="Щётка" onerror="this.onerror=null; this.src='images/щётка.jpg';">
+            </div>
+        </div>
+    <!-- 5. Щит -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_2_5.png" class="l35-t2-img" alt="Щит" onerror="this.onerror=null; this.src='images/щит.jpg';">
+            </div>
+        </div>
+
+                <!-- 12. Овощи -->
+        <div class="l35-t2-card" data-correct="true" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/lesson_32_2_11.jpeg" class="l35-t2-img" alt="Овощи" onerror="this.onerror=null; this.src='images/овощи.jpg';">
+            </div>
+        </div>
+
+             <!-- 12. Овощи -->
+        <div class="l35-t2-card" data-correct="false" onclick="toggleL35T2Card(this)">
+            <div class="l35-t2-img-box">
+                <img src="images/чашка.png" class="l35-t2-img" alt="Овощи" onerror="this.onerror=null; this.src='images/овощи.jpg';">
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-2" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task2()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №3: ЧИСТОГОВОРКИ (ПОДБЕРИ КАРТИНКУ В МАТРИЦЕ 2x3)
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 3. Повтори чистоговорки</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Повтори чистоговорки, чётко произнося слоги со звуком <b>[щ]</b>. Какая картинка подходит к каждой из них? Нажми сначала на чистоговорку, а затем на подходящую картинку внизу!
+    </p>
+
+    <!-- Блок с шестью чистоговорками -->
+    <div class="l35-t3-phrases-list">
+
+        <!-- Чистоговорка 1 -->
+        <div class="l35-t3-phrase-row" data-phrase="1" onclick="selectL35T3Phrase(this)">
+            <span class="l35-t3-phrase-num">1</span>
+            <div class="l35-t3-phrase-text">
+                <b class="l35-t3-shch">ЩА-ЩА-ЩА</b> — я поймал в реке ле<b class="l35-t3-shch">щ</b>а.
+            </div>
+            <span class="l35-t3-phrase-status">Выбрать</span>
+        </div>
+
+        <!-- Чистоговорка 2 -->
+        <div class="l35-t3-phrase-row" data-phrase="2" onclick="selectL35T3Phrase(this)">
+            <span class="l35-t3-phrase-num">2</span>
+            <div class="l35-t3-phrase-text">
+                <b class="l35-t3-shch">ЩЕ-ЩЕ-ЩЕ</b> — я не буду спать вооб<b class="l35-t3-shch">щ</b>е.
+            </div>
+            <span class="l35-t3-phrase-status">Выбрать</span>
+        </div>
+
+        <!-- Чистоговорка 3 -->
+        <div class="l35-t3-phrase-row" data-phrase="3" onclick="selectL35T3Phrase(this)">
+            <span class="l35-t3-phrase-num">3</span>
+            <div class="l35-t3-phrase-text">
+                <b class="l35-t3-shch">УЩ-УЩ-УЩ</b> — рядом с домом вырос плю<b class="l35-t3-shch">щ</b>.
+            </div>
+            <span class="l35-t3-phrase-status">Выбрать</span>
+        </div>
+
+        <!-- Чистоговорка 4 -->
+        <div class="l35-t3-phrase-row" data-phrase="4" onclick="selectL35T3Phrase(this)">
+            <span class="l35-t3-phrase-num">4</span>
+            <div class="l35-t3-phrase-text">
+                <b class="l35-t3-shch">ЩУ-ЩУ-ЩУ</b> — я друзей себе и<b class="l35-t3-shch">щ</b>у.
+            </div>
+            <span class="l35-t3-phrase-status">Выбрать</span>
+        </div>
+
+        <!-- Чистоговорка 5 -->
+        <div class="l35-t3-phrase-row" data-phrase="5" onclick="selectL35T3Phrase(this)">
+            <span class="l35-t3-phrase-num">5</span>
+            <div class="l35-t3-phrase-text">
+                <b class="l35-t3-shch">ЩЁ-ЩЁ-ЩЁ</b> — я хочу играть е<b class="l35-t3-shch">щ</b>ё.
+            </div>
+            <span class="l35-t3-phrase-status">Выбрать</span>
+        </div>
+
+        <!-- Чистоговорка 6 -->
+        <div class="l35-t3-phrase-row" data-phrase="6" onclick="selectL35T3Phrase(this)">
+            <span class="l35-t3-phrase-num">6</span>
+            <div class="l35-t3-phrase-text">
+                <b class="l35-t3-shch">ЩИ-ЩИ-ЩИ</b> — висят на вешалке пла<b class="l35-t3-shch">щ</b>и.
+            </div>
+            <span class="l35-t3-phrase-status">Выбрать</span>
+        </div>
+
+    </div>
+
+    <!-- Матрица 2х3 для 6 картинок на весь блок -->
+    <div class="l35-t3-images-grid">
+
+        <!-- Картинка 1: Мальчик не спит (подходит к чистоговорке 2) -->
+        <div class="l35-t3-img-card" data-match="2" onclick="assignL35T3Image(this)">
+            <div class="l35-t3-badge-slot"></div>
+            <div class="l35-t3-img-wrap">
+                <img src="images/lesson_35_3_1.png" class="l35-t3-img" alt="Мальчик на кровати" onerror="this.onerror=null; this.src='images/lesson_35_3_1.jpeg'; this.onerror=function(){this.src='images/lesson_35_3_1.jpg';};">
+            </div>
+        </div>
+
+        <!-- Картинка 2: Лещ в ведре (подходит к чистоговорке 1) -->
+        <div class="l35-t3-img-card" data-match="1" onclick="assignL35T3Image(this)">
+            <div class="l35-t3-badge-slot"></div>
+            <div class="l35-t3-img-wrap">
+                <img src="images/lesson_35_3_2.png" class="l35-t3-img" alt="Лещ в ведре" onerror="this.onerror=null; this.src='images/lesson_35_3_2.jpeg'; this.onerror=function(){this.src='images/lesson_35_3_2.jpg';};">
+            </div>
+        </div>
+
+        <!-- Картинка 3: Дом с плющом (подходит к чистоговорке 3) -->
+        <div class="l35-t3-img-card" data-match="3" onclick="assignL35T3Image(this)">
+            <div class="l35-t3-badge-slot"></div>
+            <div class="l35-t3-img-wrap">
+                <img src="images/lesson_35_3_3.png" class="l35-t3-img" alt="Дом с плющом" onerror="this.onerror=null; this.src='images/lesson_35_3_3.jpeg'; this.onerror=function(){this.src='images/lesson_35_3_3.jpg';};">
+            </div>
+        </div>
+
+        <!-- Картинка 4: Мальчик с мячом (подходит к чистоговорке 5) -->
+        <div class="l35-t3-img-card" data-match="5" onclick="assignL35T3Image(this)">
+            <div class="l35-t3-badge-slot"></div>
+            <div class="l35-t3-img-wrap">
+                <img src="images/lesson_35_3_4.png" class="l35-t3-img" alt="Мальчик с мячом" onerror="this.onerror=null; this.src='images/lesson_35_3_4.jpeg'; this.onerror=function(){this.src='images/lesson_35_3_4.jpg';};">
+            </div>
+        </div>
+
+        <!-- Картинка 5: Дети-друзья (подходит к чистоговорке 4) -->
+        <div class="l35-t3-img-card" data-match="4" onclick="assignL35T3Image(this)">
+            <div class="l35-t3-badge-slot"></div>
+            <div class="l35-t3-img-wrap">
+                <img src="images/lesson_35_3_5.png" class="l35-t3-img" alt="Дети-друзья" onerror="this.onerror=null; this.src='images/lesson_35_3_5.jpeg'; this.onerror=function(){this.src='images/lesson_35_3_5.jpg';};">
+            </div>
+        </div>
+
+        <!-- Картинка 6: Шкаф с плащами (подходит к чистоговорке 6) -->
+        <div class="l35-t3-img-card" data-match="6" onclick="assignL35T3Image(this)">
+            <div class="l35-t3-badge-slot"></div>
+            <div class="l35-t3-img-wrap">
+                <img src="images/lesson_35_3_6.png" class="l35-t3-img" alt="Плащи на вешалке" onerror="this.onerror=null; this.src='images/lesson_35_3_6.jpeg'; this.onerror=function(){this.src='images/lesson_35_3_6.jpg';};">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-3" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task3()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №4: НАЙДИ ЛИШНЮЮ КАРТИНКУ В КАЖДОМ РЯДУ (МАТРИЦА 4x3)
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 4. Найди лишнюю картинку в каждом ряду</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно рассмотри каждый ряд картинок. Найди и выбери нажатием по <b>одной лишней картинке</b> в каждом ряду и объясни, почему она не подходит!
+    </p>
+
+    <!-- Контейнер матрицы 4х3 (3 ряда по 4 карточки) -->
+    <div class="l35-t4-matrix">
+
+        <!-- РЯД 1 -->
+        <div class="l35-t4-row" data-row="1">
+            <!-- 1. Ящик -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_2_6.jpeg" class="l35-t4-img" alt="Ящик" onerror="this.onerror=null; this.src='images/lesson_35_4_1.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_1.jpg';};">
+                </div>
+            </div>
+            <!-- 2. Шишка (ЛИШНЯЯ) -->
+            <div class="l35-t4-card" data-odd="true" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/шишка.png" class="l35-t4-img" alt="Шишка" onerror="this.onerror=null; this.src='images/lesson_35_4_2.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_2.jpg';};">
+                </div>
+            </div>
+            <!-- 3. Щит -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_2_5.png" class="l35-t4-img" alt="Щит" onerror="this.onerror=null; this.src='images/lesson_35_4_3.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_3.jpg';};">
+                </div>
+            </div>
+            <!-- 4. Щенок -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_2_4.jpeg" class="l35-t4-img" alt="Щенок" onerror="this.onerror=null; this.src='images/lesson_35_4_4.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_4.jpg';};">
+                </div>
+            </div>
+        </div>
+
+        <!-- РЯД 2 -->
+        <div class="l35-t4-row" data-row="2">
+            <!-- 5. Цыплёнок (ЛИШНИЙ) -->
+            <div class="l35-t4-card" data-odd="true" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/zerno.png" class="l35-t4-img" alt="Цыплёнок" onerror="this.onerror=null; this.src='images/lesson_35_4_5.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_5.jpg';};">
+                </div>
+            </div>
+            <!-- 6. Щука -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_2_3.jpeg" class="l35-t4-img" alt="Щука" onerror="this.onerror=null; this.src='images/lesson_35_4_6.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_6.jpg';};">
+                </div>
+            </div>
+            <!-- 7. Щавель -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_2_2.jpeg" class="l35-t4-img" alt="Щавель" onerror="this.onerror=null; this.src='images/lesson_35_4_7.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_7.jpg';};">
+                </div>
+            </div>
+            <!-- 8. Клещи -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/клещи.png" class="l35-t4-img" alt="Клещи" onerror="this.onerror=null; this.src='images/lesson_35_4_8.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_8.jpg';};">
+                </div>
+            </div>
+        </div>
+
+        <!-- РЯД 3 -->
+        <div class="l35-t4-row" data-row="3">
+            <!-- 9. Карандаш (ЛИШНИЙ) -->
+            <div class="l35-t4-card" data-odd="true" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/карандаш.png" class="l35-t4-img" alt="Карандаш" onerror="this.onerror=null; this.src='images/lesson_35_4_9.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_9.jpg';};">
+                </div>
+            </div>
+            <!-- 10. Овощи -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_33_3_2.jpeg" class="l35-t4-img" alt="Овощи" onerror="this.onerror=null; this.src='images/lesson_35_4_10.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_10.jpg';};">
+                </div>
+            </div>
+            <!-- 11. Ящерица -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_5_5.jpeg" class="l35-t4-img" alt="Ящерица" onerror="this.onerror=null; this.src='images/lesson_35_4_11.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_11.jpg';};">
+                </div>
+            </div>
+            <!-- 12. Щётка -->
+            <div class="l35-t4-card" data-odd="false" onclick="selectL35T4Card(this)">
+                <div class="l35-t4-img-box">
+                    <img src="images/lesson_32_2_1.jpeg" class="l35-t4-img" alt="Щётка" onerror="this.onerror=null; this.src='images/lesson_35_4_12.jpeg'; this.onerror=function(){this.src='images/lesson_35_4_12.jpg';};">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-4" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task4()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №5: ЗАГАДКИ СО ЗВУКОМ [Щ]
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 5. Отгадай загадки</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Прочитай внимательно каждую загадку и впиши отгадку в окошко. Все слова-отгадки начинаются со звука <b>[щ]</b>!
+    </p>
+
+    <!-- Сетка из 9 карточек с загадками -->
+    <div class="l35-t5-grid">
+
+        <!-- Загадка 1: Щенок -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №1</span>
+            </div>
+            <div class="l35-t5-poem">
+                Уши торчком,<br>
+                Хвост крючком.<br>
+                Весело лает,<br>
+                В дом не пускает.
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щенок|щеночек" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 2: Щётка (щётки) -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №2</span>
+            </div>
+            <div class="l35-t5-poem">
+                Капризные сандалии<br>
+                Однажды мне сказали:<br>
+                «Боимся мы щекотки<br>
+                Сапожной строгой ...»
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щётки" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 3: Щека -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №3</span>
+            </div>
+            <div class="l35-t5-poem">
+                Нежная равнина,<br>
+                Мягкая перина,<br>
+                А посмотришь ласково —<br>
+                Зальётся красной краскою.
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щека|щёчка" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 4: Щётка -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №4</span>
+            </div>
+            <div class="l35-t5-poem">
+                Кто меня назвать не сможет?<br>
+                Я на ежика похожа.<br>
+                Я от пыли и от пятен<br>
+                Охраняю ваше платье.
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щётка|щёточка" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 5: Щеглы -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №5</span>
+            </div>
+            <div class="l35-t5-poem">
+                Птичка славная лесная,<br>
+                Рады ей, названье зная:<br>
+                Пёстры, бойки и малы<br>
+                Скачут по ветвям ...
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щеглы|щегол" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 6: Щедрость -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №6</span>
+            </div>
+            <div class="l35-t5-poem">
+                Люди разные бывают —<br>
+                Что-то ищут, добывают.<br>
+                Но одни таят лишь вредность,<br>
+                А другие — сама ...
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щедрость" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 7: Щёки -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №7</span>
+            </div>
+            <div class="l35-t5-poem">
+                Я у хомки-хомяка брал вчера уроки,<br>
+                Как получше набивать угощеньем ...
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щёки|щёчки" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 8: Щука -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №8</span>
+            </div>
+            <div class="l35-t5-poem">
+                В тихой заводи, а ну-ка,<br>
+                Кто пескарика съел? ...
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щука" placeholder="Впиши отгадку...">
+        </div>
+
+        <!-- Загадка 9: Щавель -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №9</span>
+            </div>
+            <div class="l35-t5-poem">
+                Кислой травки поищи,<br>
+                Из неё ты сваришь щи.
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щавель" placeholder="Впиши отгадку...">
+        </div>
+
+      <!-- Загадка 9: Щавель -->
+        <div class="l35-t5-card">
+            <div class="l35-t5-header">
+                <span class="l35-t5-badge">Загадка №10</span>
+            </div>
+            <div class="l35-t5-poem">
+               В реку грека сунул руку,<br>
+               И его куснула ... .
+            </div>
+            <input type="text" class="l35-t5-input" data-answer="щука" placeholder="Впиши отгадку...">
+        </div>
+
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-5" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task5()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №6: НАЙДИ СПРЯТАННЫЕ БУКВЫ Щ И ПОСЧИТАЙ ИХ
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 6. Найди спрятанные буквы «Щ»</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно рассмотри запутанный рисунок и найди спрятанные буквы <b>«Щ»</b> (большие и маленькие, печатные и прописные). Посчитай, сколько букв удалось найти и впиши число в окошко!
+    </p>
+
+    <!-- Контейнер с изображением-головоломкой -->
+    <div class="l35-t6-img-box">
+        <img src="images/lesson_35_6.png" class="l35-t6-main-img" alt="Найди спрятанные буквы Щ" onerror="this.onerror=null; this.src='images/lesson_35_6.jpeg'; this.onerror=function(){this.src='images/lesson_35_6.jpg';};">
+    </div>
+
+    <!-- Блок для ввода количества найденных букв -->
+    <div class="l35-t6-answer-box">
+        <label for="l35-t6-count-input" class="l35-t6-label">Сколько букв «Щ» ты нашёл на картинке?</label>
+        <input type="number" id="l35-t6-count-input" class="l35-t6-input" data-min="4" data-max="6" min="0" max="20" placeholder="?">
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-6" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task6()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №7: ЖЕСТЫ (8 КАРТОЧЕК, ПО 4 В ОДИН РЯД)
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 7. Жесты</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Покажи жест, как на картинке, и чётко произнеси слово со звуком <b>[щ]</b>. Нажимай на каждую карточку после того, как выполнишь движение и назовёшь слово!
+    </p>
+
+    <!-- Сетка из 8 карточек с жестами (по 4 в один ряд) -->
+    <div class="l35-t6-gestures-grid">
+
+        <!-- 1. Овощи -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word">ово<b class="l35-t6-shch">щ</b>и</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_1.png" class="l35-t6-img" alt="Овощи" onerror="this.onerror=null; this.src='images/lesson_35_6_1.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_1.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 2. Щегол -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word"><b class="l35-t6-shch">щ</b>егол</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_2.png" class="l35-t6-img" alt="Щегол" onerror="this.onerror=null; this.src='images/lesson_35_6_2.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_2.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 3. Прищепка -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word">при<b class="l35-t6-shch">щ</b>епка</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_3.png" class="l35-t6-img" alt="Прищепка" onerror="this.onerror=null; this.src='images/lesson_35_6_3.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_3.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 4. Плащ -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word">пла<b class="l35-t6-shch">щ</b></div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_4.png" class="l35-t6-img" alt="Плащ" onerror="this.onerror=null; this.src='images/lesson_35_6_4.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_4.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 5. Ящик -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word">я<b class="l35-t6-shch">щ</b>ик</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_5.png" class="l35-t6-img" alt="Ящик" onerror="this.onerror=null; this.src='images/lesson_35_6_5.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_5.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 6. Клещи -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word">кле<b class="l35-t6-shch">щ</b>и</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_6.png" class="l35-t6-img" alt="Клещи" onerror="this.onerror=null; this.src='images/lesson_35_6_6.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_6.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 7. Щавель -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word"><b class="l35-t6-shch">щ</b>авель</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_7.png" class="l35-t6-img" alt="Щавель" onerror="this.onerror=null; this.src='images/lesson_35_6_7.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_7.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+        <!-- 8. Щенок -->
+        <div class="l35-t6-gesture-card" onclick="toggleL35T6Gesture(this)">
+            <div class="l35-t6-word"><b class="l35-t6-shch">щ</b>енок</div>
+            <div class="l35-t6-img-box">
+                <img src="images/lesson_35_6_8.png" class="l35-t6-img" alt="Щенок" onerror="this.onerror=null; this.src='images/lesson_35_6_8.jpeg'; this.onerror=function(){this.src='images/lesson_35_6_8.jpg';};">
+            </div>
+            <div class="l35-t6-status">⚪ Выполнить</div>
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-6" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task6()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №8: УПРАЖНЕНИЕ «НАСТРОЕНИЕ»
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 8. Упражнение «Настроение»</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Иришка рассматривала картинки вместе с Речевичком. «Как ты думаешь, этот бык весёлый или грустный?» — спросил Речевичок Иришку. «Он <b>мычащий</b>», — ответила Иришка. Речевичку понравились слова Иришки, и он придумал вот такое задание. Попробуй ответить на вопросы и ты!
+    </p>
+
+    <!-- Основной контейнер: вопросы слева, иллюстрация справа -->
+    <div class="l35-t8-layout">
+
+        <!-- Левая колонка: 5 вопросов с полями ввода -->
+        <div class="l35-t8-questions">
+
+            <!-- 1. Лев -->
+            <div class="l35-t8-row">
+                <span class="l35-t8-question">Лев рычит. Он какой?</span>
+                <input type="text" class="l35-t8-input" data-answer="рычащий" placeholder="Он ...">
+            </div>
+
+            <!-- 2. Пёс -->
+            <div class="l35-t8-row">
+                <span class="l35-t8-question">Пёс ворчит. Он какой?</span>
+                <input type="text" class="l35-t8-input" data-answer="ворчащий" placeholder="Он ...">
+            </div>
+
+            <!-- 3. Бык -->
+            <div class="l35-t8-row">
+                <span class="l35-t8-question">Бык мычит. Он какой?</span>
+                <input type="text" class="l35-t8-input" data-answer="мычащий" placeholder="Он ...">
+            </div>
+
+            <!-- 4. Петух -->
+            <div class="l35-t8-row">
+                <span class="l35-t8-question">Петух кричит. Он какой?</span>
+                <input type="text" class="l35-t8-input" data-answer="кричащий" placeholder="Он ...">
+            </div>
+
+            <!-- 5. Рыба -->
+            <div class="l35-t8-row">
+                <span class="l35-t8-question">Рыба молчит. Она какая?</span>
+                <input type="text" class="l35-t8-input" data-answer="молчащая" placeholder="Она ...">
+            </div>
+
+        </div>
+
+        <!-- Правая колонка: иллюстрация с животными -->
+        <div class="l35-t8-img-col">
+            <div class="l35-t8-img-card">
+                <img src="images/lesson_35_8.png" class="l35-t8-img" alt="Животные: петух, лев, пёс, бык, рыба" onerror="this.onerror=null; this.src='images/lesson_35_8.jpeg'; this.onerror=function(){this.src='images/lesson_35_8.jpg';};">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-8" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task8()">Проверить</button>
+    </div>
+</div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №9: ФИЛВОРД — НАЙДИ СЛОВА СО ЗВУКОМ [Щ] (10x10)
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 9. Найди слова со звуком [Щ]</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Найди в таблице 8 спрятанных слов со звуком <b>[щ]</b>. Нажимай на буквы слова — они станут <b>зелёными</b>, а когда слово будет собрано целиком, его буквы перекрасятся в <b>синий цвет</b>!
+    </p>
+
+    <!-- Список из 8 слов для поиска -->
+    <div class="l35-t9-words-panel" id="l35-t9-words-panel">
+        <span class="l35-t9-word-badge" data-word="гонщик">гонщик</span>
+        <span class="l35-t9-word-badge" data-word="щит">щит</span>
+        <span class="l35-t9-word-badge" data-word="щербатый">щербатый</span>
+        <span class="l35-t9-word-badge" data-word="овощи">овощи</span>
+        <span class="l35-t9-word-badge" data-word="кащей">кащей</span>
+        <span class="l35-t9-word-badge" data-word="щавель">щавель</span>
+        <span class="l35-t9-word-badge" data-word="ящик">ящик</span>
+        <span class="l35-t9-word-badge" data-word="пещера">пещера</span>
+    </div>
+
+    <!-- Матрица букв 10х10 (генерируется скриптом) -->
+    <div class="l35-t9-grid-wrapper">
+        <div class="l35-t9-grid" id="l35-t9-grid"></div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-35-9" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL35Task9()">Проверить</button>
+    </div>
+</div>
+
+
+
+
+
+</div>
+
+
+
+<script src="lesson-35.js"></script>
+</body>
+</html>
