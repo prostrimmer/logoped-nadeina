@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 36 - Дифференциация звуков [C] - [Щ]</title>
+    <link rel="stylesheet" href="lesson-36.css">
+</head>
+<body>
+
+<div class="content-wrapper">
+    <header class="main-header">
+        <div class="lesson-badge">Урок 36 - Дифференциация звуков [C] - [Щ]</div>
+    </header>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №1: ДИФФЕРЕНЦИАЦИЯ ЗВУКОВ [Щ] – [СЬ] В СЛОГАХ
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 1. Дифференциация звуков в слогах</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Чётко произноси пары и цепочки слогов, различая мягкий звук <b>[сь]</b> и звук <b>[щ]</b>. Нажимай на каждую карточку со слогами после того, как прочитаешь её без ошибок!
+        </p>
+
+        <!-- Часть 1: Пары слогов (4 колонки x 5 рядов = 20 карточек) -->
+        <div class="l36-t1-subtitle">Часть 1. Прочитай пары слогов</div>
+        <div class="l36-t1-grid">
+            <!-- Ряд 1 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЩА</span> – <span class="l36-t1-s">СЯ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">СЯ</span> – <span class="l36-t1-shch">ЩА</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">АСЬ</span> – <span class="l36-t1-shch">АЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">АЩ</span> – <span class="l36-t1-s">АСЬ</span></div>
+
+            <!-- Ряд 2 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЩУ</span> – <span class="l36-t1-s">СЮ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">СЮ</span> – <span class="l36-t1-shch">ЩУ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЯЩ</span> – <span class="l36-t1-s">ЯСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЯСЬ</span> – <span class="l36-t1-shch">ЯЩ</span></div>
+
+            <!-- Ряд 3 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЩЁ</span> – <span class="l36-t1-s">СЁ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">СЁ</span> – <span class="l36-t1-shch">ЩЁ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ОСЬ</span> – <span class="l36-t1-shch">ОЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ОСЬ</span> – <span class="l36-t1-shch">ОЩ</span></div>
+
+            <!-- Ряд 4 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЩИ</span> – <span class="l36-t1-s">СИ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">СИ</span> – <span class="l36-t1-shch">ЩИ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЕЩ</span> – <span class="l36-t1-s">ЕСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЕСЬ</span> – <span class="l36-t1-shch">ЕЩ</span></div>
+
+            <!-- Ряд 5 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЩЕ</span> – <span class="l36-t1-s">СЕ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">СЕ</span> – <span class="l36-t1-shch">ЩЕ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">УСЬ</span> – <span class="l36-t1-shch">УЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">УЩ</span> – <span class="l36-t1-s">УСЬ</span></div>
+        </div>
+
+        <!-- Часть 2: Цепочки из трёх слогов (4 колонки x 6 рядов = 24 карточки) -->
+        <div class="l36-t1-subtitle">Часть 2. Прочитай цепочки из трёх слогов</div>
+        <div class="l36-t1-grid l36-t1-grid-triplets">
+            <!-- Ряд 1 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">АСЬ</span> – <span class="l36-t1-shch">АЩ</span> – <span class="l36-t1-s">АСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">АЩ</span> – <span class="l36-t1-s">АСЬ</span> – <span class="l36-t1-shch">АЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">АСЬ</span> – <span class="l36-t1-s">АСЬ</span> – <span class="l36-t1-shch">АЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">АЩ</span> – <span class="l36-t1-shch">АЩ</span> – <span class="l36-t1-s">АСЬ</span></div>
+
+            <!-- Ряд 2 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЯСЬ</span> – <span class="l36-t1-shch">ЯЩ</span> – <span class="l36-t1-s">ЯСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЯЩ</span> – <span class="l36-t1-s">ЯСЬ</span> – <span class="l36-t1-shch">ЯЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЯСЬ</span> – <span class="l36-t1-s">ЯСЬ</span> – <span class="l36-t1-shch">ЯЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЯЩ</span> – <span class="l36-t1-shch">ЯЩ</span> – <span class="l36-t1-s">ЯСЬ</span></div>
+
+            <!-- Ряд 3 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ОСЬ</span> – <span class="l36-t1-shch">ОЩ</span> – <span class="l36-t1-s">ОСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ОЩ</span> – <span class="l36-t1-s">ОСЬ</span> – <span class="l36-t1-shch">ОЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ОСЬ</span> – <span class="l36-t1-s">ОСЬ</span> – <span class="l36-t1-shch">ОЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ОЩ</span> – <span class="l36-t1-shch">ОЩ</span> – <span class="l36-t1-s">ОСЬ</span></div>
+
+            <!-- Ряд 4 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЕСЬ</span> – <span class="l36-t1-shch">ЕЩ</span> – <span class="l36-t1-s">ЕСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЕЩ</span> – <span class="l36-t1-s">ЕСЬ</span> – <span class="l36-t1-shch">ЕЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЕСЬ</span> – <span class="l36-t1-s">ЕСЬ</span> – <span class="l36-t1-shch">ЕЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЕЩ</span> – <span class="l36-t1-shch">ЕЩ</span> – <span class="l36-t1-s">ЕСЬ</span></div>
+
+            <!-- Ряд 5 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">УСЬ</span> – <span class="l36-t1-shch">УЩ</span> – <span class="l36-t1-s">УСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">УЩ</span> – <span class="l36-t1-s">УСЬ</span> – <span class="l36-t1-shch">УЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">УСЬ</span> – <span class="l36-t1-s">УСЬ</span> – <span class="l36-t1-shch">УЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">УЩ</span> – <span class="l36-t1-shch">УЩ</span> – <span class="l36-t1-s">УСЬ</span></div>
+
+            <!-- Ряд 6 -->
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЮСЬ</span> – <span class="l36-t1-shch">ЮЩ</span> – <span class="l36-t1-s">ЮСЬ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЮЩ</span> – <span class="l36-t1-s">ЮСЬ</span> – <span class="l36-t1-shch">ЮЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-s">ЮСЬ</span> – <span class="l36-t1-s">ЮСЬ</span> – <span class="l36-t1-shch">ЮЩ</span></div>
+            <div class="l36-t1-item" onclick="toggleL36T1Item(this)"><span class="l36-t1-shch">ЮЩ</span> – <span class="l36-t1-shch">ЮЩ</span> – <span class="l36-t1-s">ЮСЬ</span></div>
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-1" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task1()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №2: РАСПРЕДЕЛИ СЛОВА В ТРИ СТОЛБИКА (С / Щ / С и Щ)
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 2. Разложи слова в три столбика</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Прочитай слова и распредели их в три столбика: в первый — слова с буквой <b>с</b>, во второй — слова с буквой <b>щ</b>, в третий — слова, в которых есть сразу обе буквы <b>с</b> и <b>щ</b>. Нажми на слово, а затем на подходящий столбик!
+        </p>
+
+        <!-- Банк слов для распределения (23 слова) -->
+        <div class="l36-t2-word-bank" id="l36-t2-word-bank">
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">рысь</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">лещ</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">освещать</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">тащить</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">мощный</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">свищи</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">секунда</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">угощение</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">следы</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">пощада</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">посещать</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">щемит</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">сгущать</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">носилки</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">трещина</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">поросята</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">смешной</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">спящая</button>
+            <button type="button" class="l36-t2-word-chip" data-col="2" onclick="selectL36T2Word(this)">морщит</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">село</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">существо</button>
+            <button type="button" class="l36-t2-word-chip" data-col="1" onclick="selectL36T2Word(this)">сеять</button>
+            <button type="button" class="l36-t2-word-chip" data-col="3" onclick="selectL36T2Word(this)">существительное</button>
+        </div>
+
+        <!-- Три столбика для сортировки -->
+        <div class="l36-t2-columns">
+
+            <!-- Столбик 1: Буква С -->
+            <div class="l36-t2-column" data-target-col="1" onclick="placeL36T2Word(this)">
+                <div class="l36-t2-col-header">Буква <span class="l36-t2-letter">С</span></div>
+                <div class="l36-t2-col-body"></div>
+            </div>
+
+            <!-- Столбик 2: Буква Щ -->
+            <div class="l36-t2-column" data-target-col="2" onclick="placeL36T2Word(this)">
+                <div class="l36-t2-col-header">Буква <span class="l36-t2-letter">Щ</span></div>
+                <div class="l36-t2-col-body"></div>
+            </div>
+
+            <!-- Столбик 3: Буквы С и Щ -->
+            <div class="l36-t2-column" data-target-col="3" onclick="placeL36T2Word(this)">
+                <div class="l36-t2-col-header">Буквы <span class="l36-t2-letter">С</span> и <span class="l36-t2-letter">Щ</span></div>
+                <div class="l36-t2-col-body"></div>
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-2" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task2()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №3: ВСТАВЬ ПРОПУЩЕННЫЕ БУКВЫ С ИЛИ Щ
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 3. Вставь буквы «с» или «щ»</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Прочитай слова, вписывая в окошки пропущенные буквы <b>с</b> или <b>щ</b>. Объясни значение непонятных слов!
+        </p>
+
+        <!-- Сетка слов 4х3 (3 ряда по 4 слова) -->
+        <div class="l36-t3-grid">
+
+            <!-- 1. сварщик -->
+            <div class="l36-t3-word-card">
+                <input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">вар<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ик
+            </div>
+
+            <!-- 2. сгущать -->
+            <div class="l36-t3-word-card">
+                <input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">гу<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ать
+            </div>
+
+            <!-- 3. посвящать -->
+            <div class="l36-t3-word-card">
+                по<input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">вя<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ать
+            </div>
+
+            <!-- 4. блестящий -->
+            <div class="l36-t3-word-card">
+                бле<input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">тя<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ий
+            </div>
+
+            <!-- 5. спящий -->
+            <div class="l36-t3-word-card">
+                <input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">пя<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ий
+            </div>
+
+            <!-- 6. существо -->
+            <div class="l36-t3-word-card">
+                <input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">у<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ество
+            </div>
+
+            <!-- 7. часовщик -->
+            <div class="l36-t3-word-card">
+                ча<input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">ов<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ик
+            </div>
+
+            <!-- 8. кусающий -->
+            <div class="l36-t3-word-card">
+                ку<input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">аю<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ий
+            </div>
+
+            <!-- 9. смещать -->
+            <div class="l36-t3-word-card">
+                <input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">ме<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ать
+            </div>
+
+            <!-- 10. освещать -->
+            <div class="l36-t3-word-card">
+                о<input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">ве<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ать
+            </div>
+
+            <!-- 11. носильщик -->
+            <div class="l36-t3-word-card">
+                но<input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">иль<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ик
+            </div>
+
+            <!-- 12. смотрящий -->
+            <div class="l36-t3-word-card">
+                <input type="text" maxlength="1" class="l36-t3-char" data-answer="с" aria-label="Буква 1">мотря<input type="text" maxlength="1" class="l36-t3-char" data-answer="щ" aria-label="Буква 2">ий
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-3" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task3()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №4: НАЙДИ ОШИБКИ И НАПИШИ СЛОВА ПРАВИЛЬНО (3x5)
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 4. Найди ошибки и напиши правильно</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Внимательно прочитай слова и найди ошибки (перепутаны буквы <b>с</b> и <b>щ</b>). Напиши каждое слово правильно в окошке под ним!
+        </p>
+
+        <!-- Сетка слов 3х5 (как в учебнике: 3 столбика по 5 слов) -->
+        <div class="l36-t4-grid">
+
+            <!-- Ряд 1 -->
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">сила</div>
+                <input type="text" class="l36-t4-input" data-answer="сила" data-fixed="" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">сётка</div>
+                <input type="text" class="l36-t4-input" data-answer="щётка" data-fixed="<u>щ</u>ётка" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">щипаный</div>
+                <input type="text" class="l36-t4-input" data-answer="щипаный" data-fixed="" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <!-- Ряд 2 -->
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">сёки</div>
+                <input type="text" class="l36-t4-input" data-answer="щёки" data-fixed="<u>щ</u>ёки" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">щепки</div>
+                <input type="text" class="l36-t4-input" data-answer="щепки" data-fixed="" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">кращили</div>
+                <input type="text" class="l36-t4-input" data-answer="красили" data-fixed="кра<u>с</u>или" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <!-- Ряд 3 -->
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">секолда</div>
+                <input type="text" class="l36-t4-input" data-answer="щеколда" data-fixed="<u>щ</u>еколда" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">сёлка</div>
+                <input type="text" class="l36-t4-input" data-answer="щёлка" data-fixed="<u>щ</u>ёлка" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">товариси</div>
+                <input type="text" class="l36-t4-input" data-answer="товарищи" data-fixed="товари<u>щ</u>и" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <!-- Ряд 4 -->
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">засита</div>
+                <input type="text" class="l36-t4-input" data-answer="защита" data-fixed="за<u>щ</u>ита" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">сумка</div>
+                <input type="text" class="l36-t4-input" data-answer="сумка" data-fixed="" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">секунда</div>
+                <input type="text" class="l36-t4-input" data-answer="секунда" data-fixed="" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <!-- Ряд 5 -->
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">посевы</div>
+                <input type="text" class="l36-t4-input" data-answer="посевы" data-fixed="" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">щедло</div>
+                <input type="text" class="l36-t4-input" data-answer="седло" data-fixed="<u>с</u>едло" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+            <div class="l36-t4-card">
+                <div class="l36-t4-source">щеребро</div>
+                <input type="text" class="l36-t4-input" data-answer="серебро" data-fixed="<u>с</u>еребро" placeholder="Напиши слово...">
+                <div class="l36-t4-hint"></div>
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-4" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task4()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №5: СОСТАВЬ И НАПИШИ СЛОВОСОЧЕТАНИЯ (6 СХЕМ)
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 5. Составь и напиши словосочетания</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Рассмотри схемы со словами на звуки <b>[с]</b> и <b>[щ]</b>. Составь по каждой схеме два подходящих по смыслу словосочетания и впиши их в окошки.<br>
+            <b>Образец:</b> щедрый лес — вкусный лещ.
+        </p>
+
+        <!-- Сетка из 6 карточек-схем (2 колонки по 3 ряда) -->
+        <div class="l36-t5-grid">
+
+            <!-- Карточка 1: щедрый / лещ — лес / вкусный -->
+            <div class="l36-t5-card">
+                <div class="l36-t5-diamond">
+                    <span class="l36-t5-word l36-t5-top">лещ</span>
+                    <div class="l36-t5-mid">
+                        <span class="l36-t5-word">щедрый</span>
+                        <span class="l36-t5-arrows">◇</span>
+                        <span class="l36-t5-word">вкусный</span>
+                    </div>
+                    <span class="l36-t5-word l36-t5-bottom">лес</span>
+                </div>
+                <div class="l36-t5-inputs">
+                    <input type="text" class="l36-t5-input" data-answers="щедрый лес|вкусный лещ" placeholder="1-е словосочетание...">
+                    <input type="text" class="l36-t5-input" data-answers="щедрый лес|вкусный лещ" placeholder="2-е словосочетание...">
+                </div>
+            </div>
+
+            <!-- Карточка 2: осиновая / роса — роща / блестящая -->
+            <div class="l36-t5-card">
+                <div class="l36-t5-diamond">
+                    <span class="l36-t5-word l36-t5-top">роса</span>
+                    <div class="l36-t5-mid">
+                        <span class="l36-t5-word">осиновая</span>
+                        <span class="l36-t5-arrows">◇</span>
+                        <span class="l36-t5-word">блестящая</span>
+                    </div>
+                    <span class="l36-t5-word l36-t5-bottom">роща</span>
+                </div>
+                <div class="l36-t5-inputs">
+                    <input type="text" class="l36-t5-input" data-answers="осиновая роща|блестящая роса" placeholder="1-е словосочетание...">
+                    <input type="text" class="l36-t5-input" data-answers="осиновая роща|блестящая роса" placeholder="2-е словосочетание...">
+                </div>
+            </div>
+
+            <!-- Карточка 3: поставила / плющ — плюс / посадила -->
+            <div class="l36-t5-card">
+                <div class="l36-t5-diamond">
+                    <span class="l36-t5-word l36-t5-top">плющ</span>
+                    <div class="l36-t5-mid">
+                        <span class="l36-t5-word">поставила</span>
+                        <span class="l36-t5-arrows">◇</span>
+                        <span class="l36-t5-word">посадила</span>
+                    </div>
+                    <span class="l36-t5-word l36-t5-bottom">плюс</span>
+                </div>
+                <div class="l36-t5-inputs">
+                    <input type="text" class="l36-t5-input" data-answers="поставила плюс|посадила плющ" placeholder="1-е словосочетание...">
+                    <input type="text" class="l36-t5-input" data-answers="поставила плюс|посадила плющ" placeholder="2-е словосочетание...">
+                </div>
+            </div>
+
+            <!-- Карточка 4: остались / щели — сели / щеглы -->
+            <div class="l36-t5-card">
+                <div class="l36-t5-diamond">
+                    <span class="l36-t5-word l36-t5-top">щели</span>
+                    <div class="l36-t5-mid">
+                        <span class="l36-t5-word">остались</span>
+                        <span class="l36-t5-arrows">◇</span>
+                        <span class="l36-t5-word">щеглы</span>
+                    </div>
+                    <span class="l36-t5-word l36-t5-bottom">сели</span>
+                </div>
+                <div class="l36-t5-inputs">
+                    <input type="text" class="l36-t5-input" data-answers="остались щели|щели остались|сели щеглы|щеглы сели" placeholder="1-е словосочетание...">
+                    <input type="text" class="l36-t5-input" data-answers="остались щели|щели остались|сели щеглы|щеглы сели" placeholder="2-е словосочетание...">
+                </div>
+            </div>
+
+            <!-- Карточка 5: письмо / пищать — писать / стали -->
+            <div class="l36-t5-card">
+                <div class="l36-t5-diamond">
+                    <span class="l36-t5-word l36-t5-top">пищать</span>
+                    <div class="l36-t5-mid">
+                        <span class="l36-t5-word">письмо</span>
+                        <span class="l36-t5-arrows">◇</span>
+                        <span class="l36-t5-word">стали</span>
+                    </div>
+                    <span class="l36-t5-word l36-t5-bottom">писать</span>
+                </div>
+                <div class="l36-t5-inputs">
+                    <input type="text" class="l36-t5-input" data-answers="писать письмо|письмо писать|стали пищать|пищать стали" placeholder="1-е словосочетание...">
+                    <input type="text" class="l36-t5-input" data-answers="писать письмо|письмо писать|стали пищать|пищать стали" placeholder="2-е словосочетание...">
+                </div>
+            </div>
+
+            <!-- Карточка 6: старая / весь — вещь / сплющился -->
+            <div class="l36-t5-card">
+                <div class="l36-t5-diamond">
+                    <span class="l36-t5-word l36-t5-top">весь</span>
+                    <div class="l36-t5-mid">
+                        <span class="l36-t5-word">старая</span>
+                        <span class="l36-t5-arrows">◇</span>
+                        <span class="l36-t5-word">сплющился</span>
+                    </div>
+                    <span class="l36-t5-word l36-t5-bottom">вещь</span>
+                </div>
+                <div class="l36-t5-inputs">
+                    <input type="text" class="l36-t5-input" data-answers="старая вещь|весь сплющился|сплющился весь" placeholder="1-е словосочетание...">
+                    <input type="text" class="l36-t5-input" data-answers="старая вещь|весь сплющился|сплющился весь" placeholder="2-е словосочетание...">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-5" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task5()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №6: СОСТАВЬ ПРЕДЛОЖЕНИЯ И ОТКРОЙ КАРТИНКИ
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 6. Составь и напиши предложения</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Составь и напиши предложения, используя данные слова. Там, где надо, изменяй слова по смыслу. Нажми кнопку <b>«Проверить»</b>, чтобы открыть картинки к правильным предложениям!
+        </p>
+
+        <!-- Список из 5 карточек с предложениями -->
+        <div class="l36-t6-list">
+
+            <!-- Предложение 1: Коля чистит плащ щёткой -->
+            <div class="l36-t6-card">
+                <div class="l36-t6-main">
+                    <div class="l36-t6-words">
+                        <span class="l36-t6-num">1</span>
+                        <span>Коля, чистить, щётка, плащ</span>
+                    </div>
+                    <input type="text" class="l36-t6-input" data-answers="коля чистит плащ щеткой|коля чистит щеткой плащ|коля почистил плащ щеткой|коля почистил щеткой плащ|щеткой коля чистит плащ|плащ коля чистит щеткой" placeholder="Напиши предложение...">
+                </div>
+                <div class="l36-t6-img-box">
+                    <img src="images/lesson_36_5_1.png" class="l36-t6-img" alt="Коля чистит плащ щёткой" onerror="this.onerror=null; this.src='images/lesson_36_5_1.jpeg'; this.onerror=function(){this.src='images/lesson_36_5_1.jpg';};">
+                </div>
+            </div>
+
+            <!-- Предложение 2: В роще свистят соловьи -->
+            <div class="l36-t6-card">
+                <div class="l36-t6-main">
+                    <div class="l36-t6-words">
+                        <span class="l36-t6-num">2</span>
+                        <span>в, свистеть, роща, соловьи</span>
+                    </div>
+                    <input type="text" class="l36-t6-input" data-answers="в роще свистят соловьи|соловьи свистят в роще|в роще соловьи свистят|свистят в роще соловьи|свистят соловьи в роще" placeholder="Напиши предложение...">
+                </div>
+                <div class="l36-t6-img-box">
+                    <img src="images/lesson_36_5_2.png" class="l36-t6-img" alt="В роще свистят соловьи" onerror="this.onerror=null; this.src='images/lesson_36_5_2.jpeg'; this.onerror=function(){this.src='images/lesson_36_5_2.jpg';};">
+                </div>
+            </div>
+
+            <!-- Предложение 3: Свет ярко освещает помещение -->
+            <div class="l36-t6-card">
+                <div class="l36-t6-main">
+                    <div class="l36-t6-words">
+                        <span class="l36-t6-num">3</span>
+                        <span>свет, ярко, помещение, освещать</span>
+                    </div>
+                    <input type="text" class="l36-t6-input" data-answers="свет ярко освещает помещение|ярко свет освещает помещение|свет освещает помещение ярко|помещение ярко освещает свет|ярко освещает помещение свет" placeholder="Напиши предложение...">
+                </div>
+                <div class="l36-t6-img-box">
+                    <img src="images/lesson_36_5_3.png" class="l36-t6-img" alt="Свет ярко освещает помещение" onerror="this.onerror=null; this.src='images/lesson_36_5_3.jpeg'; this.onerror=function(){this.src='images/lesson_36_5_3.jpg';};">
+                </div>
+            </div>
+
+            <!-- Предложение 4: Семья ест борщ со сметаной -->
+            <div class="l36-t6-card">
+                <div class="l36-t6-main">
+                    <div class="l36-t6-words">
+                        <span class="l36-t6-num">4</span>
+                        <span>семья, со, сметана, борщ, ест</span>
+                    </div>
+                    <input type="text" class="l36-t6-input" data-answers="семья ест борщ со сметаной|семья ест со сметаной борщ|борщ со сметаной ест семья|семья со сметаной ест борщ" placeholder="Напиши предложение...">
+                </div>
+                <div class="l36-t6-img-box">
+                    <img src="images/lesson_36_5_4.png" class="l36-t6-img" alt="Семья ест борщ со сметаной" onerror="this.onerror=null; this.src='images/lesson_36_5_4.jpeg'; this.onerror=function(){this.src='images/lesson_36_5_4.jpg';};">
+                </div>
+            </div>
+
+            <!-- Предложение 5: Дети собирают щавель в лощине -->
+            <div class="l36-t6-card">
+                <div class="l36-t6-main">
+                    <div class="l36-t6-words">
+                        <span class="l36-t6-num">5</span>
+                        <span>дети, собирать, в, щавель, лощина</span>
+                    </div>
+                    <input type="text" class="l36-t6-input" data-answers="дети собирают щавель в лощине|дети собирают в лощине щавель|в лощине дети собирают щавель|дети в лощине собирают щавель|щавель дети собирают в лощине" placeholder="Напиши предложение...">
+                </div>
+                <div class="l36-t6-img-box">
+                    <img src="images/lesson_36_5_5.png" class="l36-t6-img" alt="Дети собирают щавель в лощине" onerror="this.onerror=null; this.src='images/lesson_36_5_5.jpeg'; this.onerror=function(){this.src='images/lesson_36_5_5.jpg';};">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-6" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task6()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №7: КРОССВОРД СО ЗВУКОМ [Щ]
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 7. Реши кроссворд</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Назови предметы на картинках с цифрами от 1 до 9 и впиши слова в кроссворд. Буква <b>щ</b> уже стоит на своём месте в каждой строчке!
+        </p>
+
+        <!-- Верхний ряд картинок-подсказок (1–5) -->
+        <div class="l36-t7-clues-row">
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">1</span>
+                <img src="images/lesson_32_5_5.jpeg" class="l36-t7-clue-img" alt="Картинка 1" onerror="this.onerror=null; this.src='images/lesson_36_6_1.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_1.jpg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">2</span>
+                <img src="images/lesson_32_2_2.jpeg" class="l36-t7-clue-img" alt="Картинка 2" onerror="this.onerror=null; this.src='images/lesson_36_6_2.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_2.jpg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">3</span>
+                <img src="images/lesson_32_2_11.jpeg" class="l36-t7-clue-img" alt="Картинка 3" onerror="this.onerror=null; this.src='images/lesson_36_6_3.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_3.jpg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">4</span>
+                <img src="images/lesson_32_2_4.jpeg" class="l36-t7-clue-img" alt="Картинка 4" onerror="this.onerror=null; this.src='images/lesson_36_6_4.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_4.jpg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">5</span>
+                <img src="images/lesson_36_6_5.png" class="l36-t7-clue-img" alt="Картинка 5" onerror="this.onerror=null; this.src='images/lesson_36_6_5.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_5.jpg';};">
+            </div>
+        </div>
+
+        <!-- Сетка кроссворда (9 строк) -->
+        <div class="l36-t7-crossword-wrap">
+            <div class="l36-t7-crossword">
+
+                <!-- Строка 1: ЯЩЕРИЦА (7 букв) -->
+                <div class="l36-t7-cw-row" data-word="ящерица">
+                    <div class="l36-t7-cw-num">1</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="я" aria-label="Слово 1, буква 1">
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="е" aria-label="Слово 1, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="р" aria-label="Слово 1, буква 4">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="и" aria-label="Слово 1, буква 5">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="ц" aria-label="Слово 1, буква 6">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="а" aria-label="Слово 1, буква 7">
+                </div>
+
+                <!-- Строка 2: ЩАВЕЛЬ (6 букв) -->
+                <div class="l36-t7-cw-row" data-word="щавель">
+                    <div class="l36-t7-cw-num">2</div>
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="а" aria-label="Слово 2, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="в" aria-label="Слово 2, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="е" aria-label="Слово 2, буква 4">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="л" aria-label="Слово 2, буква 5">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="ь" aria-label="Слово 2, буква 6">
+                </div>
+
+                <!-- Строка 3: ОВОЩИ (5 букв) -->
+                <div class="l36-t7-cw-row" data-word="овощи">
+                    <div class="l36-t7-cw-num">3</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="о" aria-label="Слово 3, буква 1">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="в" aria-label="Слово 3, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="о" aria-label="Слово 3, буква 3">
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="и" aria-label="Слово 3, буква 5">
+                </div>
+
+                <!-- Строка 4: ЩЕНОК (5 букв) -->
+                <div class="l36-t7-cw-row" data-word="щенок">
+                    <div class="l36-t7-cw-num">4</div>
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="е" aria-label="Слово 4, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="н" aria-label="Слово 4, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="о" aria-label="Слово 4, буква 4">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="к" aria-label="Слово 4, буква 5">
+                </div>
+
+                <!-- Строка 5: КЛЕЩИ (5 букв) -->
+                <div class="l36-t7-cw-row" data-word="клещи">
+                    <div class="l36-t7-cw-num">5</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="к" aria-label="Слово 5, буква 1">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="л" aria-label="Слово 5, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="е" aria-label="Слово 5, буква 3">
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="и" aria-label="Слово 5, буква 5">
+                </div>
+
+                <!-- Строка 6: ЩЁТКА (5 букв) -->
+                <div class="l36-t7-cw-row" data-word="щётка">
+                    <div class="l36-t7-cw-num">6</div>
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="ё" aria-label="Слово 6, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="т" aria-label="Слово 6, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="к" aria-label="Слово 6, буква 4">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="а" aria-label="Слово 6, буква 5">
+                </div>
+
+                <!-- Строка 7: ЯЩИК (4 буквы) -->
+                <div class="l36-t7-cw-row" data-word="ящик">
+                    <div class="l36-t7-cw-num">7</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="я" aria-label="Слово 7, буква 1">
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="и" aria-label="Слово 7, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="к" aria-label="Слово 7, буква 4">
+                </div>
+
+                <!-- Строка 8: ЩУКА (4 буквы) -->
+                <div class="l36-t7-cw-row" data-word="щука">
+                    <div class="l36-t7-cw-num">8</div>
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="у" aria-label="Слово 8, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="к" aria-label="Слово 8, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="а" aria-label="Слово 8, буква 4">
+                </div>
+
+                <!-- Строка 9: ЩЕКА (4 буквы) -->
+                <div class="l36-t7-cw-row" data-word="щека">
+                    <div class="l36-t7-cw-num">9</div>
+                    <div class="l36-t7-cw-cell fixed-shch">щ</div>
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="е" aria-label="Слово 9, буква 2">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="к" aria-label="Слово 9, буква 3">
+                    <input type="text" maxlength="1" class="l36-t7-cw-cell" data-letter="а" aria-label="Слово 9, буква 4">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Нижний ряд картинок-подсказок (6–9) -->
+        <div class="l36-t7-clues-row l36-t7-clues-bottom">
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">6</span>
+                <img src="images/щетка.png" class="l36-t7-clue-img" alt="Картинка 6" onerror="this.onerror=null; this.src='images/lesson_36_6_6.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_6.jpg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">7</span>
+                <img src="images/lesson_32_2_6.jpeg" class="l36-t7-clue-img" alt="Картинка 7" onerror="this.onerror=null; this.src='images/lelesson_32_2_6.jpeg'; this.onerror=function(){this.src='images/lesson_32_2_6.jpeg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">8</span>
+                <img src="lesson_32_2_3.jpeg" class="l36-t7-clue-img" alt="Картинка 8" onerror="this.onerror=null; this.src='images/lesson_32_2_3.jpeg'; this.onerror=function(){this.src='images/lesson_32_2_3.jpeg';};">
+            </div>
+            <div class="l36-t7-clue-card">
+                <span class="l36-t7-clue-num">9</span>
+                <img src="images/lesson_31_7_7.jpeg" class="l36-t7-clue-img" alt="Картинка 9" onerror="this.onerror=null; this.src='images/lesson_36_6_9.jpeg'; this.onerror=function(){this.src='images/lesson_36_6_9.jpg';};">
+            </div>
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-7" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task7()">Проверить</button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ЗАДАНИЕ №8: НАЗОВИ ПРЕДМЕТ И ПОКАЖИ ЖЕСТ РУКОЙ
+         ========================================================= -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 8. Назови предмет и покажи жест</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Посмотри на картинку, назови каждый предмет со звуками <b>[с]</b> и <b>[щ]</b> и покажи соответствующий жест рукой. Нажми на карточку, когда выполнишь все движения!
+        </p>
+
+        <!-- Контейнер для двух полных панелей с предметами и жестами -->
+        <div class="l36-t8-panels">
+
+            <!-- Панель 1: снежинка, щит, снеговик, серьги, овощи, апельсин -->
+            <div class="l36-t8-panel-card" onclick="toggleL36T8Panel(this)">
+                <div class="l36-t8-img-wrap">
+                    <img src="images/lesson_36_7_1.png" class="l36-t8-img" alt="Панель 1: снежинка, щит, снеговик, серьги, овощи, апельсин" onerror="this.onerror=null; this.src='images/lesson_36_7_1.jpeg'; this.onerror=function(){this.src='images/lesson_36_7_1.jpg';};">
+                </div>
+                <div class="l36-t8-status">⚪ Нажми, когда назовёшь все 6 предметов и покажешь жесты</div>
+            </div>
+
+            <!-- Панель 2: сено, щенок, сито, щука, ящик, семечки -->
+            <div class="l36-t8-panel-card" onclick="toggleL36T8Panel(this)">
+                <div class="l36-t8-img-wrap">
+                    <img src="images/lesson_36_7_2.png" class="l36-t8-img" alt="Панель 2: сено, щенок, сито, щука, ящик, семечки" onerror="this.onerror=null; this.src='images/lesson_36_7_2.jpeg'; this.onerror=function(){this.src='images/lesson_36_7_2.jpg';};">
+                </div>
+                <div class="l36-t8-status">⚪ Нажми, когда назовёшь все 6 предметов и покажешь жесты</div>
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка проверки -->
+        <div id="res-36-8" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL36Task8()">Проверить</button>
+        </div>
+    </div>
+
+<!-- =========================================================
+     ЗАДАНИЕ №9: РАССКАЗ «ЯЩЕРИЦА» И ОТВЕТЫ НА ВОПРОСЫ
+     ========================================================= -->
+<div class="white-card">
+    <h2 class="card-title">Задание 9. Прочитай рассказ и ответь на вопросы</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно прочитай рассказ, рассмотри картинку и напиши ответы на вопросы в окошках. Старайся чётко произносить звуки [с] и [щ] при чтении и пересказе!
+    </p>
+
+    <!-- Текст рассказа -->
+    <div class="l36-t9-story-box">
+        <div class="l36-t9-story-title">Ящерица</div>
+        <div class="l36-t9-story-text">
+            <p>
+                Вася гулял в роще. Около тропинки он заметил камень, на котором сидела ящерица. Вася подошёл, и ящерица угрожающе открыла ротик, но не убежала. Вася осторожно взял ящерицу за туловище, а она крепко уцепилась за Васин плащ.
+            </p>
+            <p>
+                Ящерица что-то защищала. Вася сдвинул камень и увидел в ямке ящерок. Вася сразу поставил камень на место и посадил защитницу на него.
+            </p>
+        </div>
+    </div>
+
+    <!-- Картинка на всю ширину фрейма после текста -->
+    <div class="l36-t9-story-img-wrap">
+        <img src="images/lesson_36_9.png" class="l36-t9-story-img" alt="Вася и ящерица на камне" onerror="this.onerror=null; this.src='images/lesson_36_9.jpeg'; this.onerror=function(){this.src='images/lesson_36_9.jpg';};">
+    </div>
+
+    <!-- Блок из 6 вопросов к рассказу -->
+    <div class="l36-t9-questions-list">
+
+        <!-- Вопрос 1 -->
+        <div class="l36-t9-q-card">
+            <div class="l36-t9-q-header">
+                <span class="l36-t9-q-num">1</span>
+                <span class="l36-t9-q-text">Где гулял Вася?</span>
+            </div>
+            <input type="text" class="l36-t9-input" data-keywords="в роще" placeholder="Напиши ответ...">
+        </div>
+
+        <!-- Вопрос 2 -->
+        <div class="l36-t9-q-card">
+            <div class="l36-t9-q-header">
+                <span class="l36-t9-q-num">2</span>
+                <span class="l36-t9-q-text">Что заметил Вася около тропинки?</span>
+            </div>
+            <input type="text" class="l36-t9-input" data-keywords="камень" placeholder="Напиши ответ...">
+        </div>
+
+        <!-- Вопрос 3 -->
+        <div class="l36-t9-q-card">
+            <div class="l36-t9-q-header">
+                <span class="l36-t9-q-num">3</span>
+                <span class="l36-t9-q-text">Что сделала ящерица, когда Вася подошёл?</span>
+            </div>
+            <input type="text" class="l36-t9-input" data-keywords="открыла ротик|открыла рот|не убежала" placeholder="Напиши ответ...">
+        </div>
+
+        <!-- Вопрос 4 -->
+        <div class="l36-t9-q-card">
+            <div class="l36-t9-q-header">
+                <span class="l36-t9-q-num">4</span>
+                <span class="l36-t9-q-text">Как Вася взял ящерицу?</span>
+            </div>
+            <input type="text" class="l36-t9-input" data-keywords="осторожно|за туловище" placeholder="Напиши ответ...">
+        </div>
+
+        <!-- Вопрос 5 -->
+        <div class="l36-t9-q-card">
+            <div class="l36-t9-q-header">
+                <span class="l36-t9-q-num">5</span>
+                <span class="l36-t9-q-text">За что уцепилась ящерица?</span>
+            </div>
+            <input type="text" class="l36-t9-input" data-keywords="за плащ|за васин плащ" placeholder="Напиши ответ...">
+        </div>
+
+        <!-- Вопрос 6 -->
+        <div class="l36-t9-q-card">
+            <div class="l36-t9-q-header">
+                <span class="l36-t9-q-num">6</span>
+                <span class="l36-t9-q-text">Кого защищала ящерица?</span>
+            </div>
+            <input type="text" class="l36-t9-input" data-keywords="ящерок|детенышей|малышей" placeholder="Напиши ответ...">
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-36-9" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL36Task9()">Проверить</button>
+    </div>
+</div>
+
+
+    
+</div>
+<script src="lesson-36.js"></script>
+</body>
+</html>

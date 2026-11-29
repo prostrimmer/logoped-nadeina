@@ -1,0 +1,1227 @@
+/* ОБЩИЕ СТИЛИ СТРАНИЦЫ */
+body {
+    margin: 0;                  /* Убираем внешние отступы */
+    padding: 0;                 /* Убираем внутренние отступы по умолчанию */
+    background-color: #99dfff;  /* Основной светло-голубой фон страницы */
+    font-family: 'Comic Sans MS', sans-serif; /* Детский шрифт, используемый во всех уроках */
+}
+
+.content-wrapper { 
+    padding: 15px 10px;         /* Отступы вокруг всего контента */
+}
+
+.main-header { 
+    text-align: center;         /* Центрирование шапки урока */
+}
+
+.lesson-badge {
+    display: inline-block;      /* Плашка отображается как блочный элемент в строке */
+    background: #fff9c4;        /* Светло-жёлтый фон плашки заголовка урока */
+    padding: 8px 30px;          /* Внутренние отступы плашки */
+    border-radius: 15px;        /* Скругление углов плашки */
+    color: #ff6d00;             /* Ярко-оранжевый цвет текста */
+    font-weight: bold;          /* Жирное начертание текста */
+    font-size: 1.6em;           /* Размер шрифта заголовка урока */
+    margin-bottom: 15px;        /* Отступ снизу от плашки */
+    box-shadow: 0 4px 0 #ffd600; /* Тень под плашкой для объёма */
+}
+
+.white-card {
+    background: #f0faff;        /* Светлый голубовато-белый фон карточки задания */
+    border: 6px solid #ffd600;  /* Толстая жёлтая рамка вокруг карточки */
+    border-radius: 30px;        /* Большое скругление углов карточки */
+    padding: 15px 25px;         /* Внутренние отступы внутри карточки */
+    max-width: 750px;           /* Максимальная ширина карточки */
+    margin: 0 auto 20px;        /* Центрирование и отступ между карточками */
+    box-shadow: 0 10px 0 rgba(0,0,0,0.05); /* Лёгкая тень под карточкой */
+}
+
+.card-title {
+    color: #ff7043;             /* Оранжевый цвет заголовка задания */
+    text-align: center;         /* Центрирование заголовка */
+    font-size: 1.8em;           /* Размер шрифта заголовка */
+    margin: 0 0 10px 0;         /* Отступы вокруг заголовка */
+}
+
+.yellow-divider {
+    height: 4px;                /* Высота разделительной линии */
+    background-color: #ffd600;  /* Жёлтый цвет разделителя */
+    margin-bottom: 20px;        /* Отступ снизу от линии */
+}
+
+.card-instruction {
+    font-size: 1.25rem;         /* Размер текста инструкции */
+    color: #2c3e50;             /* Тёмно-синий цвет текста инструкции */
+    text-align: left;           /* Выравнивание инструкции по левому краю */
+    margin: 15px 0 25px 0;      /* Отступы сверху и снизу */
+    line-height: 1.2;           /* Межстрочный интервал для удобства чтения */
+}
+
+/* СТИЛИ ДЛЯ ЦЕНТРИРОВАНИЯ И ОФОРМЛЕНИЯ КНОПКИ ПРОВЕРКИ */
+
+.btn-box {
+    display: flex;                                              /* Включаем флекс-контейнер для кнопки */
+    justify-content: center;                                    /* Центрируем кнопку строго по горизонтали */
+    margin-top: 0px;                                            /* Добавляем отступ сверху от задания до кнопки */
+}
+
+.orange-check-btn {
+    background: linear-gradient(to bottom, #ff9244, #f57c00);   /* Создаем оранжевый градиент как на макете */
+    color: #ffffff;                                             /* Устанавливаем белый цвет текста */
+    font-family: 'Comic Sans MS', sans-serif;                   /* Поддерживаем единый детский шрифт */
+    font-size: 1.5em;                                           /* Устанавливаем крупный, читаемый размер шрифта */
+    font-weight: bold;                                          /* Делаем текст жирным */
+    padding: 12px 60px;                                         /* Задаем внутренние отступы для вытянутой формы */
+    border: none;                                               /* Убираем стандартную браузерную рамку */
+    border-radius: 40px;                                        /* Делаем края сильно скругленными (овальными) */
+    box-shadow: 0 6px 0 #d84315;                                /* Добавляем темный "объем" под кнопкой */
+    cursor: pointer;                                            /* Меняем курсор на палец при наведении */
+    transition: all 0.2s ease;                                  /* Плавная анимация при нажатии */
+}
+
+.orange-check-btn:hover {
+    transform: translateY(-2px);                                /* Легкое приподнятие кнопки при наведении */
+    box-shadow: 0 8px 0 #d84315;                                /* Увеличение тени для эффекта парения */
+}
+
+.orange-check-btn:active {
+    transform: translateY(4px);                                 /* Кнопка "вдавливается" при клике */
+    box-shadow: 0 2px 0 #d84315;                                /* Тень уменьшается при нажатии */
+}
+
+.result-text {
+    text-align: center;                                         /* Центрируем текст результата над кнопкой */
+    font-size: 1.3em;                                           /* Размер шрифта сообщения об успехе */
+    margin: 15px 0;                                             /* Вертикальные отступы для текста */
+    min-height: 1.5em;                                          /* Резервируем место, чтобы контент не прыгал */
+}
+
+/* НАЧАЛО ОСНОВНОГО БЛОКА CSS */
+
+/* =========================================================
+   ЗАДАНИЕ 1: ДИФФЕРЕНЦИАЦИЯ ЗВУКОВ [Щ] – [СЬ] В СЛОГАХ
+   ========================================================= */
+
+.l36-t1-subtitle {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #ff7043;
+    margin: 10px 0 10px 4px;
+}
+
+.l36-t1-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t1-item {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 14px;
+    padding: 10px 6px;
+    text-align: center;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #2c3e50;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+    transition: all 0.18s ease;
+    box-sizing: border-box;
+}
+
+.l36-t1-grid-triplets .l36-t1-item {
+    font-size: 1.02rem;
+    padding: 10px 4px;
+}
+
+.l36-t1-item:hover {
+    background-color: #e1f5fe;
+    border-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.l36-t1-shch {
+    color: #ff6d00;
+}
+
+.l36-t1-s {
+    color: #0288d1;
+}
+
+/* Состояние прочитанной карточки слогов */
+.l36-t1-item.read {
+    background-color: #d4edda !important;
+    border-color: #27ae60 !important;
+    color: #155724 !important;
+    box-shadow: 0 3px 8px rgba(39, 174, 96, 0.2);
+}
+
+.l36-t1-item.read .l36-t1-shch,
+.l36-t1-item.read .l36-t1-s {
+    color: #155724 !important;
+}
+
+@media (max-width: 680px) {
+    .l36-t1-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .l36-t1-grid-triplets .l36-t1-item {
+        font-size: 1rem;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 2: СТИЛИ ДЛЯ СОРТИРОВКИ СЛОВ В ТРИ СТОЛБИКА (С / Щ)
+   ========================================================= */
+
+.l36-t2-word-bank {
+    background: #ffffff;
+    border: 2.5px dashed #81d4fa;
+    border-radius: 18px;
+    padding: 14px;
+    min-height: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.l36-t2-word-chip {
+    background: #e1f5fe;
+    border: 2px solid #29b6f6;
+    border-radius: 12px;
+    padding: 6px 12px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2c3e50;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.18s ease;
+}
+
+.l36-t2-word-chip:hover {
+    background-color: #b3e5fc;
+    transform: translateY(-2px);
+}
+
+.l36-t2-word-chip.selected-chip {
+    background-color: #fff9c4 !important;
+    border-color: #ff9800 !important;
+    color: #e65100 !important;
+    box-shadow: 0 3px 8px rgba(255, 152, 0, 0.35);
+    transform: scale(1.06);
+}
+
+.l36-t2-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t2-column {
+    background: #ffffff;
+    border: 3px solid #b3e5fc;
+    border-radius: 18px;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+}
+
+.l36-t2-column:hover {
+    border-color: #ff9800;
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.2);
+}
+
+.l36-t2-col-header {
+    background: #fff9c4;
+    border-bottom: 3px solid #ffd600;
+    padding: 10px 8px;
+    text-align: center;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #2c3e50;
+    user-select: none;
+}
+
+.l36-t2-letter {
+    color: #ff6d00;
+    font-size: 1.25rem;
+}
+
+.l36-t2-col-body {
+    flex: 1;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.l36-t2-col-body .l36-t2-word-chip {
+    width: 94%;
+    text-align: center;
+    padding: 5px 6px;
+    font-size: 1rem;
+    word-break: break-word;
+}
+
+.l36-t2-word-chip.correct {
+    background-color: #d4edda !important;
+    border-color: #27ae60 !important;
+    color: #155724 !important;
+}
+
+.l36-t2-word-chip.wrong {
+    background-color: #f8d7da !important;
+    border-color: #e74c3c !important;
+    color: #721c24 !important;
+}
+
+@media (max-width: 680px) {
+    .l36-t2-columns {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .l36-t2-column {
+        min-height: 120px;
+    }
+
+    .l36-t2-col-body {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .l36-t2-col-body .l36-t2-word-chip {
+        width: auto;
+        padding: 5px 12px;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 3: СТИЛИ ДЛЯ ВСТАВКИ БУКВ «С» И «Щ» В СЛОВА (4x3)
+   ========================================================= */
+
+.l36-t3-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t3-word-card {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 14px;
+    padding: 12px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #2c3e50;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.l36-t3-word-card:hover {
+    border-color: #2980b9;
+}
+
+.l36-t3-char {
+    width: 28px;
+    height: 32px;
+    margin: 0 2px;
+    border: 2px solid #3498db;
+    border-radius: 7px;
+    background-color: #f0f9ff;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #ff6d00;
+    text-align: center;
+    text-transform: lowercase;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.18s ease;
+}
+
+.l36-t3-char:focus {
+    border-color: #ff9800;
+    background-color: #fff9c4;
+    box-shadow: 0 0 6px rgba(255, 152, 0, 0.35);
+}
+
+.l36-t3-char.correct {
+    border-color: #27ae60 !important;
+    background-color: #d4edda !important;
+    color: #155724 !important;
+}
+
+.l36-t3-char.wrong {
+    border-color: #e74c3c !important;
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+}
+
+.l36-t3-word-card.word-correct {
+    background-color: #f1fbf4;
+    border-color: #27ae60;
+}
+
+@media (max-width: 720px) {
+    .l36-t3-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+
+@media (max-width: 420px) {
+    .l36-t3-word-card {
+        font-size: 1rem;
+        padding: 10px 4px;
+    }
+
+    .l36-t3-char {
+        width: 24px;
+        height: 28px;
+        font-size: 1rem;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 4: СТИЛИ ДЛЯ ИСПРАВЛЕНИЯ ОШИБОК В СЛОВАХ (3x5)
+   ========================================================= */
+
+.l36-t4-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t4-card {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 14px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.l36-t4-card:hover {
+    border-color: #2980b9;
+}
+
+.l36-t4-source {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.l36-t4-input {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #3498db;
+    border-radius: 9px;
+    padding: 6px 8px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2980b9;
+    text-align: center;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.l36-t4-input:focus {
+    border-color: #ff9800;
+    background-color: #fff9c4;
+    box-shadow: 0 0 6px rgba(255, 152, 0, 0.3);
+}
+
+.l36-t4-hint {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #155724;
+    min-height: 1.2em;
+    text-align: center;
+}
+
+.l36-t4-hint u {
+    color: #ff6d00;
+    text-decoration-thickness: 2.5px;
+}
+
+.l36-t4-input.correct {
+    border-color: #27ae60 !important;
+    background-color: #d4edda !important;
+    color: #155724 !important;
+}
+
+.l36-t4-card.card-correct {
+    background-color: #f1fbf4;
+    border-color: #27ae60;
+}
+
+.l36-t4-input.wrong {
+    border-color: #e74c3c !important;
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+}
+
+@media (max-width: 680px) {
+    .l36-t4-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+
+@media (max-width: 440px) {
+    .l36-t4-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 5: СТИЛИ ДЛЯ СОСТАВЛЕНИЯ СЛОВОСОЧЕТАНИЙ ПО СХЕМАМ
+   ========================================================= */
+
+.l36-t5-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t5-card {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 16px;
+    padding: 14px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.l36-t5-card:hover {
+    border-color: #2980b9;
+}
+
+.l36-t5-diamond {
+    background: #f8fcff;
+    border: 2px dashed #81d4fa;
+    border-radius: 14px;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    user-select: none;
+}
+
+.l36-t5-mid {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.l36-t5-word {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2c3e50;
+    background: #fff9c4;
+    border: 1.5px solid #ffd600;
+    border-radius: 10px;
+    padding: 3px 10px;
+    text-align: center;
+}
+
+.l36-t5-arrows {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ff9800;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.l36-t5-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.l36-t5-input {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #3498db;
+    border-radius: 9px;
+    padding: 7px 10px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2980b9;
+    text-align: center;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.l36-t5-input:focus {
+    border-color: #ff9800;
+    background-color: #fff9c4;
+    box-shadow: 0 0 6px rgba(255, 152, 0, 0.3);
+}
+
+.l36-t5-input.correct {
+    border-color: #27ae60 !important;
+    background-color: #d4edda !important;
+    color: #155724 !important;
+}
+
+.l36-t5-card.card-correct {
+    background-color: #f1fbf4;
+    border-color: #27ae60;
+}
+
+.l36-t5-input.wrong {
+    border-color: #e74c3c !important;
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+}
+
+@media (max-width: 720px) {
+    .l36-t5-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 6: СТИЛИ ДЛЯ СОСТАВЛЕНИЯ ПРЕДЛОЖЕНИЙ С КАРТИНКАМИ
+   ========================================================= */
+
+.l36-t6-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t6-card {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 16px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+    transition: all 0.25s ease;
+}
+
+.l36-t6-card:hover {
+    border-color: #2980b9;
+}
+
+.l36-t6-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.l36-t6-words {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.l36-t6-num {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #ff7043;
+    color: #ffffff;
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.l36-t6-input {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2980b9;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.l36-t6-input:focus {
+    border-color: #ff9800;
+    background-color: #fff9c4;
+    box-shadow: 0 0 6px rgba(255, 152, 0, 0.3);
+}
+
+.l36-t6-input.correct {
+    border-color: #27ae60 !important;
+    background-color: #d4edda !important;
+    color: #155724 !important;
+}
+
+.l36-t6-card.card-correct {
+    background-color: #f1fbf4;
+    border-color: #27ae60;
+}
+
+.l36-t6-input.wrong {
+    border-color: #e74c3c !important;
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+}
+
+.l36-t6-img-box {
+    display: none;
+    width: 145px;
+    height: 145px;
+    border-radius: 14px;
+    border: 3px solid #27ae60;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(39, 174, 96, 0.25);
+}
+
+.l36-t6-img-box.revealed {
+    display: block;
+    animation: l36T6PopIn 0.35s ease;
+}
+
+.l36-t6-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@keyframes l36T6PopIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 600px) {
+    .l36-t6-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .l36-t6-img-box {
+        width: 180px;
+        height: 180px;
+        margin: 0 auto;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 7: СТИЛИ ДЛЯ КРОССВОРДА СО ЗВУКОМ [Щ]
+   ========================================================= */
+
+.l36-t7-clues-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 18px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t7-clues-bottom {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 580px;
+    margin: 18px auto 20px auto;
+}
+
+.l36-t7-clue-card {
+    position: relative;
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 14px;
+    padding: 6px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.l36-t7-clue-card:hover {
+    border-color: #2980b9;
+}
+
+.l36-t7-clue-card.clue-solved {
+    border-color: #27ae60;
+    background-color: #f1fbf4;
+}
+
+.l36-t7-clue-num {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #ff7043;
+    color: #ffffff;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 0.95rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    user-select: none;
+}
+
+.l36-t7-clue-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.l36-t7-crossword-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.l36-t7-crossword {
+    background: #ffffff;
+    border: 3px solid #b3e5fc;
+    border-radius: 18px;
+    padding: 14px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    max-width: 100%;
+    overflow-x: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.l36-t7-cw-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.l36-t7-cw-num {
+    width: 44px;
+    height: 44px;
+    background: #fff9c4;
+    border: 2.5px solid #ffd600;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #ff6d00;
+    user-select: none;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.l36-t7-cw-cell {
+    width: 44px;
+    height: 44px;
+    border: 2.5px solid #3498db;
+    border-radius: 10px;
+    background-color: #f8fcff;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #2c3e50;
+    text-align: center;
+    text-transform: lowercase;
+    padding: 0;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+}
+
+input.l36-t7-cw-cell:focus {
+    border-color: #ff9800;
+    background-color: #fff9c4;
+    box-shadow: 0 0 6px rgba(255, 152, 0, 0.35);
+}
+
+.l36-t7-cw-cell.fixed-shch {
+    background-color: #e8f5e9;
+    border-color: #66bb6a;
+    color: #2e7d32;
+    user-select: none;
+}
+
+.l36-t7-cw-cell.correct {
+    background-color: #d4edda !important;
+    border-color: #27ae60 !important;
+    color: #155724 !important;
+}
+
+.l36-t7-cw-cell.wrong {
+    background-color: #f8d7da !important;
+    border-color: #e74c3c !important;
+    color: #721c24 !important;
+}
+
+@media (max-width: 600px) {
+    .l36-t7-clues-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .l36-t7-clues-bottom {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .l36-t7-clue-card {
+        height: 95px;
+    }
+
+    .l36-t7-crossword {
+        padding: 10px;
+        gap: 4px;
+    }
+
+    .l36-t7-cw-row {
+        gap: 3px;
+    }
+
+    .l36-t7-cw-num,
+    .l36-t7-cw-cell {
+        width: 34px;
+        height: 34px;
+        font-size: 1.1rem;
+        border-radius: 7px;
+        border-width: 2px;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 8: СТИЛИ ДЛЯ ПАНЕЛЕЙ ПРЕДМЕТОВ И ЖЕСТОВ (ВО ВСЮ ШИРИНУ)
+   ========================================================= */
+
+.l36-t8-panels {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t8-panel-card {
+    background: #ffffff;
+    border: 3px solid #b3e5fc;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.l36-t8-panel-card:hover {
+    transform: translateY(-2px);
+    border-color: #2980b9;
+    box-shadow: 0 6px 14px rgba(41, 128, 185, 0.15);
+}
+
+.l36-t8-img-wrap {
+    width: 100%;
+    background: #ffffff;
+    display: block;
+}
+
+.l36-t8-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.l36-t8-status {
+    background: #e1f5fe;
+    border-top: 2px solid #b3e5fc;
+    padding: 10px 14px;
+    text-align: center;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #0288d1;
+    transition: all 0.2s ease;
+}
+
+.l36-t8-panel-card.done {
+    border-color: #27ae60 !important;
+    box-shadow: 0 4px 12px rgba(39, 174, 96, 0.25);
+}
+
+.l36-t8-panel-card.done .l36-t8-status {
+    background-color: #27ae60 !important;
+    border-top-color: #27ae60 !important;
+    color: #ffffff !important;
+}
+
+@media (max-width: 560px) {
+    .l36-t8-status {
+        font-size: 0.95rem;
+        padding: 8px 10px;
+    }
+}
+
+/* =========================================================
+   ЗАДАНИЕ 9: СТИЛИ ДЛЯ РАССКАЗА «ЯЩЕРИЦА» И ВОПРОСОВ
+   ========================================================= */
+
+.l36-t9-story-box {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 18px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.l36-t9-story-title {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ff6d00;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.l36-t9-story-text {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.15rem;
+    color: #2c3e50;
+    line-height: 1.5;
+}
+
+.l36-t9-story-text p {
+    margin: 0 0 10px 0;
+    text-indent: 24px;
+}
+
+.l36-t9-story-text p:last-child {
+    margin-bottom: 0;
+}
+
+.l36-t9-story-img-wrap {
+    width: 100%;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 3px solid #b3e5fc;
+    background: #ffffff;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.l36-t9-story-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.l36-t9-questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.l36-t9-q-card {
+    background: #ffffff;
+    border: 2.5px solid #b3e5fc;
+    border-radius: 15px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.l36-t9-q-card:hover {
+    border-color: #2980b9;
+}
+
+.l36-t9-q-card.card-correct {
+    background-color: #f1fbf4;
+    border-color: #27ae60;
+}
+
+.l36-t9-q-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.l36-t9-q-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #ff7043;
+    color: #ffffff;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.l36-t9-q-text {
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.l36-t9-input {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2980b9;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.l36-t9-input:focus {
+    border-color: #ff9800;
+    background-color: #fff9c4;
+    box-shadow: 0 0 6px rgba(255, 152, 0, 0.3);
+}
+
+.l36-t9-input.correct {
+    border-color: #27ae60 !important;
+    background-color: #d4edda !important;
+    color: #155724 !important;
+}
+
+.l36-t9-input.wrong {
+    border-color: #e74c3c !important;
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+}
+
+@media (max-width: 680px) {
+    .l36-t9-story-text {
+        font-size: 1.05rem;
+    }
+}
