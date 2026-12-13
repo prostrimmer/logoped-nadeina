@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 37 - Дифференциация звуков [Ш] - [Щ]</title>
+    <link rel="stylesheet" href="lesson-37.css">
+</head>
+<body>
+
+<div class="content-wrapper">
+    <header class="main-header">
+        <div class="lesson-badge">Урок 37 - Дифференциация звуков [Ш] - [Щ]</div>
+    </header>
+
+<!-- ЗАДАНИЕ 1: Прочитай слоги -->
+<div class="white-card">
+    <h2 class="card-title">Задание 1. Прочитай слоги</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно читай ряды слогов, чётко проговаривая звуки <b>[ш]</b> и <b>[щ]</b>. Нажимай на каждую строчку, когда прочитаешь её без ошибок!
+    </p>
+
+    <!-- Сетка для слогов (2 колонки) -->
+    <div class="l37-t1-grid">
+        <!-- Левый столбик -->
+        <div class="l37-t1-col">
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ША – ЩА – ША</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ЩУ – ШУ – ЩУ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ЩИ – ШИ – ШИ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ОЩ – АЩ – ОШ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">УШ – УЩ – АЩ</span>
+            </div>
+        </div>
+
+        <!-- Правый столбик -->
+        <div class="l37-t1-col">
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ЮЩ – ЯЩ – ЯШ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ОЩ – АЩ – ША – ШИ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ЩА – АЩ – ОЩ – ОШ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ШЕ – ЩЕ – ЕЩ – ЭЩ</span>
+            </div>
+            <div class="l37-t1-row" onclick="toggleL37T1Row(this)">
+                <span class="l37-t1-icon">⚪</span>
+                <span class="l37-t1-text">ШИ – ЩИ – ЫШ – ИЩ</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-37-1" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL37Task1()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 2: Вставь буквы Ш или Щ -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 2. Вставь буквы Ш или Щ</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Прочитай слова и вставь пропущенные буквы <b>Ш</b> или <b>Щ</b> в пустые клетки. Будь внимателен!
+        </p>
+
+        <!-- Сетка для слов (автоматическое распределение) -->
+        <div class="l37-t2-grid">
+            <!-- Слова из первой картинки -->
+            <div class="l37-t2-word" data-answer="щ">О б е <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> а г</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> а й б а</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> а п к а</div>
+            <div class="l37-t2-word" data-answer="щ">п и <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="ш">м ы <input type="text" class="l37-t2-input" maxlength="1"> а т а</div>
+            <div class="l37-t2-word" data-answer="ш">у <input type="text" class="l37-t2-input" maxlength="1"> а н к а</div>
+            <div class="l37-t2-word" data-answer="ш">р е <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">у г о <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">в р а <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="ш">д ы <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="ш">м е <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">т р е <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">п р о <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> а х м а т ы</div>
+            <div class="l37-t2-word" data-answer="ш">л а п <input type="text" class="l37-t2-input" maxlength="1"> а</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> а р ф</div>
+            <div class="l37-t2-word" data-answer="щ">п о м е <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">о б р а <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">д о <input type="text" class="l37-t2-input" maxlength="1"> а т ы й</div>
+            <div class="l37-t2-word" data-answer="щ">в о з в р а <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">в о с х и <input type="text" class="l37-t2-input" maxlength="1"> а т ь</div>
+
+            <div class="l37-t2-word" data-answer="щ">И <input type="text" class="l37-t2-input" maxlength="1"> у</div>
+            <div class="l37-t2-word" data-answer="ш">м е <input type="text" class="l37-t2-input" maxlength="1"> о к</div>
+            <div class="l37-t2-word" data-answer="ш">п и <input type="text" class="l37-t2-input" maxlength="1"> у</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> у м</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> у т</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> у б а</div>
+            <div class="l37-t2-word" data-answer="щ">т а <input type="text" class="l37-t2-input" maxlength="1"> у</div>
+            <div class="l37-t2-word" data-answer="щ">у г о <input type="text" class="l37-t2-input" maxlength="1"> у</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> у т к а</div>
+            <div class="l37-t2-word" data-answer="щ">м и <input type="text" class="l37-t2-input" maxlength="1"> е н ь</div>
+            <div class="l37-t2-word" data-answer="щ">о <input type="text" class="l37-t2-input" maxlength="1"> е й н и к</div>
+            <div class="l37-t2-word" data-answer="щ">п о м е <input type="text" class="l37-t2-input" maxlength="1"> у</div>
+            <div class="l37-t2-word" data-answer="щ">т р е <input type="text" class="l37-t2-input" maxlength="1"> у</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> у к а</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> у п а т ь</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> ё к и</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> ё т к а</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> к а ф</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> т а б</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> ё л к а т ь</div>
+            <div class="l37-t2-word" data-answer="щ">з а <input type="text" class="l37-t2-input" maxlength="1"> ё л к а</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> м е л ь</div>
+            <div class="l37-t2-word" data-answer="щ"><input type="text" class="l37-t2-input" maxlength="1"> т у к а</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> к о л а</div>
+            <div class="l37-t2-word" data-answer="ш">с г у <input type="text" class="l37-t2-input" maxlength="1"> ё н н ы й</div>
+            <div class="l37-t2-word" data-answer="ш"><input type="text" class="l37-t2-input" maxlength="1"> а м а н</div>
+        </div>
+
+        <!-- Блок вывода результата и кнопка -->
+        <div id="res-37-2" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL37Task2()">Проверить</button>
+        </div>
+    </div>
+
+<!-- ЗАДАНИЕ 3: Расколдуй слова -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 3. Расколдуй слова</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Какие слова заколдовала Баба-яга? Назови предметы на картинках и выдели первые звуки. Запиши получившиеся слова в поля внизу.
+        </p>
+
+        <!-- Сетка для ребусов (2 колонки) -->
+        <div class="l37-t3-grid">
+            
+            <!-- Ребус 1 -->
+            <div class="l37-t3-card">
+                <div class="l37-t3-img-box">
+                    <img src="images/lesson-37-3-1.png" class="l37-t3-img" alt="Ребус 1" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t3-input" data-answer="клешни" placeholder="Напиши слово...">
+            </div>
+
+            <!-- Ребус 2 -->
+            <div class="l37-t3-card">
+                <div class="l37-t3-img-box">
+                    <img src="images/lesson-37-3-2.png" class="l37-t3-img" alt="Ребус 2" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t3-input" data-answer="клещи" placeholder="Напиши слово...">
+            </div>
+
+            <!-- Ребус 3 -->
+            <div class="l37-t3-card">
+                <div class="l37-t3-img-box">
+                    <img src="images/lesson-37-3-3.png" class="l37-t3-img" alt="Ребус 3" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t3-input" data-answer="укушу" placeholder="Напиши слово...">
+            </div>
+
+            <!-- Ребус 4 -->
+            <div class="l37-t3-card">
+                <div class="l37-t3-img-box">
+                    <img src="images/lesson-37-3-4.png" class="l37-t3-img" alt="Ребус 4" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t3-input" data-answer="щипать" placeholder="Напиши слово...">
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка -->
+        <div id="res-37-3" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL37Task3()">Проверить</button>
+        </div>
+    </div>
+
+ <!-- ЗАДАНИЕ 4: Вставь пропущенные буквы -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 4. Вставь пропущенные буквы</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Рассмотри картинки. Прочитай определения и впиши слова в пустые клетки. Каждая буква должна находиться в своей ячейке!
+        </p>
+
+        <!-- Большая картинка сверху -->
+        <div class="l37-t4-main-img-box">
+            <img src="images/lesson-37-4.png" class="l37-t4-main-img" alt="Иллюстрация к заданию" onerror="this.style.display='none';">
+        </div>
+
+        <!-- Сетка для слов (2 колонки) -->
+        <div class="l37-t4-grid">
+            
+            <!-- Левая колонка -->
+            <div class="l37-t4-col">
+                <!-- 1. ТОВАРИЩ (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="товарищ">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">- синоним слова «друг».</div>
+                </div>
+                
+                <!-- 2. ЛАНДЫШИ (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="ландыши">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– весенние цветы белого цвета.</div>
+                </div>
+                
+                <!-- 3. КОРА (4 буквы) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="кора">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– она бывает берёзовой.</div>
+                </div>
+                
+                <!-- 4. ШАХМАТЫ (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="шахматы">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">- настольная игра.</div>
+                </div>
+                
+                <!-- 5. СВАРЩИК (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="сварщик">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– профессия.</div>
+                </div>
+                
+                <!-- 6. ШИПОВНИК (8 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="шиповник">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– колючий кустарник.</div>
+                </div>
+                
+                <!-- 7. ОШЕЙНИК (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="ошейник">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– надевают на шею собаке.</div>
+                </div>
+                
+                <!-- 8. ЩЁТКА (5 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="щётка|щетка">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">- ей чистят одежду, обувь.</div>
+                </div>
+                
+                <!-- 9. МИШЕНЬ (6 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="мишень">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– в неё нужно попасть.</div>
+                </div>
+
+                <!-- 10. ЩЕЛКУНЧИК (9 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="щелкунчик">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– деревянная игрушка-орехокол.</div>
+                </div>
+            </div>
+
+            <!-- Правая колонка -->
+            <div class="l37-t4-col">
+                <!-- 11. ЩУКА (4 буквы) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="щука">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">- рыба.</div>
+                </div>
+                
+                <!-- 12. КАМЫШИ (6 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="камыши">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– они растут у реки.</div>
+                </div>
+                
+                <!-- 13. РЕШЕНИЕ (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="решение">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– это есть у задачи.</div>
+                </div>
+                
+                <!-- 14. УЩЕЛЬЕ (6 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="ущелье">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">- низина между отвесными склонами гор.</div>
+                </div>
+                
+                <!-- 15. ШЛЮПКА (6 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="шлюпка">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– небольшая лодка.</div>
+                </div>
+                
+                <!-- 16. ПОМОЩНИК (8 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="помощник">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– тот, кто оказывает помощь.</div>
+                </div>
+                
+                <!-- 17. ШТУРВАЛ (7 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="штурвал">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– руль на корабле.</div>
+                </div>
+                
+                <!-- 18. ЩЕГОЛ (5 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="щегол">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– птица.</div>
+                </div>
+                
+                <!-- 19. ШНУРОК (6 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="шнурок">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– его завязывают (обувь).</div>
+                </div>
+                
+                <!-- 20. ЩЕНОК (5 букв) -->
+                <div class="l37-t4-word">
+                    <div class="l37-t4-cells" data-answer="щенок">
+                        <input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1"><input type="text" class="l37-t4-input" maxlength="1">
+                    </div>
+                    <div class="l37-t4-desc">– детёныш собаки.</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка -->
+        <div id="res-37-4" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL37Task4()">Проверить</button>
+        </div>
+    </div>
+
+
+<!-- ЗАДАНИЕ 5: Придумай предложения -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 5. Придумай предложения</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Рассмотри пары картинок. Придумай и запиши интересные предложения с этими словами. Например: <i>каша — щенок. Забавный щенок с удовольствием ест пшённую кашу.</i>
+        </p>
+
+        <!-- Сетка для карточек с картинками -->
+        <div class="l37-t5-grid">
+            
+            <!-- Карточка 1: Дома — Шары -->
+            <div class="l37-t5-card">
+                <div class="l37-t5-img-box">
+                    <img src="images/lesson-37-5-1.png" class="l37-t5-img" alt="Дома" onerror="this.style.display='none';">
+                    <img src="images/lesson-37-5-2.png" class="l37-t5-img" alt="Шары" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t5-input" placeholder="Напиши предложение...">
+            </div>
+
+            <!-- Карточка 2: Вешалка — Халат -->
+            <div class="l37-t5-card">
+                <div class="l37-t5-img-box">
+                    <img src="images/lesson_32_2_5.png" class="l37-t5-img" alt="Вешалка" onerror="this.style.display='none';">
+                    <img src="images/lesson-37-5-4.png" class="l37-t5-img" alt="Халат" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t5-input" placeholder="Напиши предложение...">
+            </div>
+
+            <!-- Карточка 3: Село — Плащ -->
+            <div class="l37-t5-card">
+                <div class="l37-t5-img-box">
+                    <img src="images/lesson-37-5-5.png" class="l37-t5-img" alt="Село" onerror="this.style.display='none';">
+                    <img src="images/плащ.png" class="l37-t5-img" alt="Плащ" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t5-input" placeholder="Напиши предложение...">
+            </div>
+
+            <!-- Карточка 4: Здание — Овощи -->
+            <div class="l37-t5-card">
+                <div class="l37-t5-img-box">
+                    <img src="images/lesson-37-5-7.png" class="l37-t5-img" alt="Здание" onerror="this.style.display='none';">
+                    <img src="images/lesson_33_3_2.jpeg" class="l37-t5-img" alt="Овощи" onerror="this.style.display='none';">
+                </div>
+                <input type="text" class="l37-t5-input" placeholder="Напиши предложение...">
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка -->
+        <div id="res-37-5" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL37Task5()">Проверить</button>
+        </div>
+    </div>
+
+<!-- ЗАДАНИЕ 6: Посчитай вещи -->
+<div class="white-card">
+    <h2 class="card-title">Задание 6. Посчитай вещи</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Внимательно послушай стихотворение. Ответь на вопрос и запиши число в поле.
+    </p>
+
+    <!-- Контейнер для текста и картинки -->
+    <div class="l37-t6-content">
+        
+        <!-- Левая часть: стих и вопрос -->
+        <div class="l37-t6-text-box">
+            <div class="l37-t6-poem">
+                Маша раз считала вещи:<br>
+                Ящик, щётка, плащ и клещи,<br>
+                Плюс трещотка, два шарфа,<br>
+                Щит и два карандаша.
+            </div>
+            
+            <div class="l37-t6-question">
+                <b>Ответь на вопрос:</b><br>
+                Сколько было б здесь вещей,<br>
+                Если б не было клещей?
+            </div>
+        </div>
+
+        <!-- Правая часть: картинка -->
+        <div class="l37-t6-img-box">
+            <img src="images/lesson-37-6.png" class="l37-t6-img" alt="Вещи Маши" onerror="this.style.display='none';">
+        </div>
+
+    </div>
+
+    <!-- Поле для ответа -->
+    <div class="l37-t6-answer-box">
+        <label class="l37-t6-label">Ответ:</label>
+        <input type="number" class="l37-t6-input" data-answer="9" placeholder="?">
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-37-6" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL37Task6()">Проверить</button>
+    </div>
+</div>
+
+<!-- ЗАДАНИЕ 7: Найди ошибки (буквы Ш и Щ) -->
+    <div class="white-card">
+        <h2 class="card-title">Задание 7. Найди ошибки</h2>
+        <div class="yellow-divider"></div>
+        <p class="card-instruction">
+            Прочитай текст. Внимательно проверь буквы <b>Ш</b> и <b>Щ</b> в словах. Если заметишь ошибку, нажми на букву и исправь её!
+        </p>
+
+        <!-- Картинка над текстом -->
+        <div class="l37-t7-main-img-box">
+            <img src="images/lesson-37-7.png" class="l37-t7-main-img" alt="Дети в роще" onerror="this.style.display='none';">
+        </div>
+
+        <!-- Текст задания -->
+        <div class="l37-t7-text">
+            
+            <div class="l37-t7-sentence">
+                На помо<span class="l37-t7-word" data-answer="помощь">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ь
+                </span> Ване 
+                </span> при<span class="l37-t7-word" data-answer="пришёл">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ёл  </span>
+                <span class="l37-t7-word" data-answer="товарищ">
+                    товари<span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Луна осве<span class="l37-t7-word" data-answer="освещает">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>ает
+                </span> ро<span class="l37-t7-word" data-answer="рощу">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>у
+                </span>. В озере большие 
+                <span class="l37-t7-word" data-answer="лещи">
+                    ле<span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>и
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Прилетели в рощу красно<span class="l37-t7-word" data-answer="краснощёкие|краснощекие">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ёкие
+                </span> 
+                <span class="l37-t7-word" data-answer="щеглы">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>еглы
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Мы наловили ер<span class="l37-t7-word" data-answer="ершей">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ей
+                </span> и 
+                <span class="l37-t7-word" data-answer="лещей">
+                    ле<span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ей
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Птичка вере<span class="l37-t7-word" data-answer="верещала">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>ала
+                </span>, думать мне 
+                <span class="l37-t7-word" data-answer="мешала">
+                    ме<span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>ала
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Ми<span class="l37-t7-word" data-answer="миша">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>а
+                </span> и Па<span class="l37-t7-word" data-answer="паша">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>а
+                </span> играли со 
+                <span class="l37-t7-word" data-answer="щенком">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>енком
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Тётя Да<span class="l37-t7-word" data-answer="даша">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>а
+                </span> уго<span class="l37-t7-word" data-answer="угощала">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ала
+                </span> Ма<span class="l37-t7-word" data-answer="машу">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>у
+                </span>. Мне нужны 
+                <span class="l37-t7-word" data-answer="щипцы">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ипцы
+                </span>.
+            </div>
+
+            <div class="l37-t7-sentence">
+                <span class="l37-t7-word" data-answer="шелестит">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>елестит
+                </span> 
+                листва, и 
+                <span class="l37-t7-word" data-answer="щебечут">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="ш" maxlength="1"></span>ебечут
+                </span> 
+                птицы.
+            </div>
+
+            <div class="l37-t7-sentence">
+                Берёзовая ро<span class="l37-t7-word" data-answer="роща">
+                    <span class="l37-t7-cell"><input type="text" class="l37-t7-input" value="щ" maxlength="1"></span>а
+                </span>.
+            </div>
+
+        </div>
+
+        <!-- Блок вывода результата и кнопка -->
+        <div id="res-37-7" class="result-text"></div>
+        <div class="btn-box">
+            <button class="orange-check-btn" onclick="checkL37Task7()">Проверить</button>
+        </div>
+    </div>
+
+
+ 
+
+<!-- ЗАДАНИЕ 8: Поменяй порядок предложений -->
+<div class="white-card">
+    <h2 class="card-title">Задание 8. Поменяй порядок предложений</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Упражнение «Путаница». Составь рассказ правильно, поставив порядковый номер (от 1 до 5) в квадратик рядом с предложением. Затем нажми «Проверить».
+    </p>
+
+    <!-- Картинка к рассказу -->
+    <div class="l37-t8-main-img-box">
+        <img src="images/lesson-37-8.png" class="l37-t8-main-img" alt="На реке" onerror="this.style.display='none';">
+    </div>
+
+    <h3 class="l37-t8-subtitle">На реке</h3>
+
+    <!-- Список предложений -->
+    <div class="l37-t8-list">
+        <div class="l37-t8-item" data-order="5">
+            <input type="number" class="l37-t8-input" min="1" max="5" placeholder="?">
+            <span class="l37-t8-text">Гриша и Лёша вместе вытащили большую щуку.</span>
+        </div>
+        <div class="l37-t8-item" data-order="3">
+            <input type="number" class="l37-t8-input" min="1" max="5" placeholder="?">
+            <span class="l37-t8-text">У Гриши стало клевать, но он никак не мог вытащить рыбу.</span>
+        </div>
+        <div class="l37-t8-item" data-order="1">
+            <input type="number" class="l37-t8-input" min="1" max="5" placeholder="?">
+            <span class="l37-t8-text">Гриша и Лёша – настоящие товарищи.</span>
+        </div>
+        <div class="l37-t8-item" data-order="4">
+            <input type="number" class="l37-t8-input" min="1" max="5" placeholder="?">
+            <span class="l37-t8-text">Мальчик позвал товарища на помощь.</span>
+        </div>
+        <div class="l37-t8-item" data-order="2">
+            <input type="number" class="l37-t8-input" min="1" max="5" placeholder="?">
+            <span class="l37-t8-text">Они пошли ловить в реке рыбу.</span>
+        </div>
+    </div>
+
+    <!-- Блок вывода результата и кнопка -->
+    <div id="res-37-8" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL37Task8()">Проверить</button>
+    </div>
+</div>
+    
+<!-- ЗАДАНИЕ 9: Игра «Сыщик» -->
+<div class="white-card">
+    <h2 class="card-title">Задание 9. Игра «Сыщик»</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Будь внимателен, как настоящий сыщик! Посмотри на большую картинку, сосчитай, сколько раз встречается каждый предмет, и впиши цифру в клеточку снизу.
+    </p>
+
+    <!-- Большая картинка-коллаж для поиска -->
+    <div class="l37-t9-img-box">
+        <img src="images/lesson-37-9.png" class="l37-t9-collage" alt="Большая картинка сыщика" onerror="this.style.display='none';">
+    </div>
+
+    <!-- Таблица-панель счетчика: иконки и поля ввода под ними -->
+    <div class="l37-t9-table">
+        
+        <!-- 1. Шлем -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson-37-5-4.png" class="l37-t9-icon" alt="Шлем" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="4" placeholder="?">
+        </div>
+
+        <!-- 2. Вешалка -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson-37-5-5.png" class="l37-t9-icon" alt="Вешалка" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer=4" placeholder="?">
+        </div>
+
+        <!-- 3. Клещи -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson_36_6_5.png" class="l37-t9-icon" alt="Клещи" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="5" placeholder="?">
+        </div>
+
+        <!-- 4. Шары -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson-37-5-2.png" class="l37-t9-icon" alt="Шары" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="3" placeholder="?">
+        </div>
+
+        <!-- 5. Ящик -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson_32_2_6.jpeg" class="l37-t9-icon" alt="Ящик" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="4" placeholder="?">
+        </div>
+
+        <!-- 6. Щит -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson_32_2_5.jpeg" class="l37-t9-icon" alt="Щит" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="5" placeholder="?">
+        </div>
+
+        <!-- 7. Карандаши -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/карандаш.png" class="l37-t9-icon" alt="Карандаши" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="4" placeholder="?">
+        </div>
+
+        <!-- 8. Шишка -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/шишка.png" class="l37-t9-icon" alt="Шишка" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="4" placeholder="?">
+        </div>
+
+        <!-- 9. Щелкунчик -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/щелкунчик.png" class="l37-t9-icon" alt="Щелкунчик" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="4" placeholder="?">
+        </div>
+
+        <!-- 10. Щётка -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/щетка.png" class="l37-t9-icon" alt="Щётка" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="5" placeholder="?">
+        </div>
+
+        <!-- 11. Клещ -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/клещ.png" class="l37-t9-icon" alt="Клещ" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="6" placeholder="?">
+        </div>
+
+        <!-- 12. Шапка -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/шапка.png" class="l37-t9-icon" alt="Шапка" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="4" placeholder="?">
+        </div>
+                <!-- 13. Гонщик -->
+        <div class="l37-t9-col">
+            <div class="l37-t9-icon-box"><img src="images/lesson_34_4_racer_new.png" class="l37-t9-icon" alt="Шапка" onerror="this.style.display='none';"></div>
+            <input type="number" class="l37-t9-input" data-answer="1" placeholder="?">
+        </div>
+
+    </div>
+
+    <!-- Блок вывода результата и кнопка проверки -->
+    <div id="res-37-9" class="result-text"></div>
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL37Task9()">Проверить</button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+</div>
+<script src="lesson-37.js"></script>
+</body>
+</html>
