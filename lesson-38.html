@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 38 - Дифференциация звуков [Щ] - [Ш]</title>
+    <link rel="stylesheet" href="lesson-38.css">
+</head>
+<body>
+
+<div class="content-wrapper">
+    <header class="main-header">
+        <div class="lesson-badge">Урок 38 - Дифференциация звуков [Щ] - [Ш]</div>
+    </header>
+
+<!-- Карточка Задания №1: чтение пар слов с дифференциацией [Щ] и [Ш] -->
+<div class="white-card l38-t1-card">
+    <h2 class="card-title">Задание 1. Произноси и читай слова</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Чётко произноси пары слов, различая звуки <b>[щ]</b> и <b>[ш]</b>. Нажимай на каждую карточку после того, как прочитаешь её без ошибок!
+    </p>
+
+    <!-- Баннерная иллюстрация перед списком слов -->
+    <div class="l38-t1-hero-wrap">
+        <img src="images/lesson-38-1.jpg" class="l38-t1-hero-img" alt="Ретро кукольная рок-группа на сцене" onerror="this.onerror=null; this.src='images/lesson_38_1.png'; this.onerror=function(){this.src='images/lesson_38_1.jpg';};">
+    </div>
+
+    <!-- Сетка из 31 пары слов в 3 столбца -->
+    <div class="l38-t1-grid">
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">гу<span class="l38-t1-shch">щ</span>а – ту<span class="l38-t1-sh">ш</span>а</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">ча<span class="l38-t1-shch">щ</span>а – ча<span class="l38-t1-sh">ш</span>а</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">ро<span class="l38-t1-shch">щ</span>а – поро<span class="l38-t1-sh">ш</span>а</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">пи<span class="l38-t1-shch">щ</span>ать – ли<span class="l38-t1-sh">ш</span>ать</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">тре<span class="l38-t1-shch">щ</span>ать – ре<span class="l38-t1-sh">ш</span>ать</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>авель – <span class="l38-t1-sh">ш</span>алфей</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">поме<span class="l38-t1-shch">щ</span>ать – поме<span class="l38-t1-sh">ш</span>ать</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">обе<span class="l38-t1-shch">щ</span>ать – ме<span class="l38-t1-sh">ш</span>ать</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">наве<span class="l38-t1-shch">щ</span>ать – ве<span class="l38-t1-sh">ш</span>ать</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">укро<span class="l38-t1-shch">щ</span>ать – укра<span class="l38-t1-sh">ш</span>ать</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>ёлк – <span class="l38-t1-sh">ш</span>ёлк</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>ёки – <span class="l38-t1-sh">ш</span>ёпот</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>ётка – <span class="l38-t1-sh">ш</span>ёрстка</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">лу<span class="l38-t1-shch">щ</span>ёный – ту<span class="l38-t1-sh">ш</span>ёный</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">мо<span class="l38-t1-shch">щ</span>ёный – га<span class="l38-t1-sh">ш</span>ёный</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">про<span class="l38-t1-sh">ш</span>у – пи<span class="l38-t1-sh">ш</span>у</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">про<span class="l38-t1-shch">щ</span>у – про<span class="l38-t1-sh">ш</span>у</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">уго<span class="l38-t1-shch">щ</span>у – уку<span class="l38-t1-sh">ш</span>у</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">поме<span class="l38-t1-shch">щ</span>у – спе<span class="l38-t1-sh">ш</span>у</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>ука – <span class="l38-t1-sh">ш</span>убка</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">пи<span class="l38-t1-shch">щ</span>и – пи<span class="l38-t1-sh">ш</span>и</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">тре<span class="l38-t1-shch">щ</span>и – ре<span class="l38-t1-sh">ш</span>и</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">защита – защита</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">ле<span class="l38-t1-shch">щ</span>и – ер<span class="l38-t1-sh">ш</span>и</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">пла<span class="l38-t1-shch">щ</span>и – на<span class="l38-t1-sh">ш</span>и</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">ве<span class="l38-t1-shch">щ</span>и – ва<span class="l38-t1-sh">ш</span>и</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>епка – <span class="l38-t1-sh">ш</span>ейка</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)"><span class="l38-t1-shch">щ</span>ебет – <span class="l38-t1-sh">ш</span>елест</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">и<span class="l38-t1-shch">щ</span>ет – пи<span class="l38-t1-sh">ш</span>ет</div>
+        <div class="l38-t1-item" onclick="toggleL38T1Item(this)">пу<span class="l38-t1-shch">щ</span>е – ти<span class="l38-t1-sh">ш</span>е</div>
+        <div class="l38-t1-item l38-t1-item-wide" onclick="toggleL38T1Item(this)">вра<span class="l38-t1-shch">щ</span>ение – ре<span class="l38-t1-sh">ш</span>ение</div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-1" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task1()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №2: чистоговорки с дифференциацией [Ш] и [Щ] -->
+<div class="white-card l38-t2-card">
+    <h2 class="card-title">Задание 2. Прочитай чистоговорки</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Чётко проговаривай каждую строчку, различая звуки <b>[ш]</b> и <b>[щ]</b>. Нажимай на строчку, когда прочитаешь её без ошибок!
+    </p>
+
+    <!-- Контейнер с текстом чистоговорок слева и квадратной картинкой 1:1 справа -->
+    <div class="l38-t2-layout">
+        <!-- Блок чистоговорок на звуки [Ш] и [Щ] -->
+        <div class="l38-t2-lines">
+            <div class="l38-t2-line" onclick="toggleL38T2Line(this)">
+                <span class="l38-t2-sh">Ша – ша – ша</span> – погода хоро<span class="l38-t2-sh">ш</span>а.
+            </div>
+            <div class="l38-t2-line" onclick="toggleL38T2Line(this)">
+                <span class="l38-t2-sh">Шу – шу – шу</span> – конфету попро<span class="l38-t2-sh">ш</span>у.
+            </div>
+            <div class="l38-t2-line" onclick="toggleL38T2Line(this)">
+                <span class="l38-t2-sh">Ше – ше – ше</span> – принесу воды в ков<span class="l38-t2-sh">ш</span>е.
+            </div>
+            <div class="l38-t2-line l38-t2-divider-gap" onclick="toggleL38T2Line(this)">
+                <span class="l38-t2-shch">Щу – щу – щу</span> – обиды не про<span class="l38-t2-shch">щ</span>у.
+            </div>
+            <div class="l38-t2-line" onclick="toggleL38T2Line(this)">
+                <span class="l38-t2-shch">Щи – щи – щи</span> – меня ты не и<span class="l38-t2-shch">щ</span>и.
+            </div>
+            <div class="l38-t2-line" onclick="toggleL38T2Line(this)">
+                <span class="l38-t2-shch">Ще – ще – ще</span> – свёкла красная в бор<span class="l38-t2-shch">щ</span>е.
+            </div>
+        </div>
+
+        <!-- Квадратный блок иллюстрации 1:1 -->
+        <div class="l38-t2-img-box">
+            <img src="images/lesson-38-2.png" class="l38-t2-img" alt="Шапокляк и Чебурашка с конфетой, ведром и свёклой" onerror="this.onerror=null; this.src='lesson-38-2.png';">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-2" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task2()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №3: вставка букв Ш или Щ вместо пропусков -->
+<div class="white-card l38-t3-card">
+    <h2 class="card-title">Задание 3. Вставь буквы ш или щ</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Прочитай строчки и впиши в каждое окошко пропущенную букву <b>ш</b> или <b>щ</b>. Затем нажми «Проверить».
+    </p>
+
+    <!-- Список заданий с полями ввода пропущенных букв -->
+    <div class="l38-t3-list">
+        <!-- Строка 1: чаща и чаша -->
+        <div class="l38-t3-row">
+            <span class="l38-t3-num">1</span>
+            <div class="l38-t3-text">
+                Лесная ча<input type="text" maxlength="1" class="l38-t3-input" data-answer="щ" aria-label="Пропуск 1">а, глубокая ча<input type="text" maxlength="1" class="l38-t3-input" data-answer="ш" aria-label="Пропуск 2">а.
+            </div>
+        </div>
+
+        <!-- Строка 2: украшать и укрощать -->
+        <div class="l38-t3-row">
+            <span class="l38-t3-num">2</span>
+            <div class="l38-t3-text">
+                Укра<input type="text" maxlength="1" class="l38-t3-input" data-answer="ш" aria-label="Пропуск 3">ать комнату, укро<input type="text" maxlength="1" class="l38-t3-input" data-answer="щ" aria-label="Пропуск 4">ать зверей.
+            </div>
+        </div>
+
+        <!-- Строка 3: помешать и помещать -->
+        <div class="l38-t3-row">
+            <span class="l38-t3-num">3</span>
+            <div class="l38-t3-text">
+                Поме<input type="text" maxlength="1" class="l38-t3-input" data-answer="ш" aria-label="Пропуск 5">ать ложкой суп, поме<input type="text" maxlength="1" class="l38-t3-input" data-answer="щ" aria-label="Пропуск 6">ать заметку в журнал.
+            </div>
+        </div>
+
+        <!-- Строка 4: прошу и прощу -->
+        <div class="l38-t3-row">
+            <span class="l38-t3-num">4</span>
+            <div class="l38-t3-text">
+                Не про<input type="text" maxlength="1" class="l38-t3-input" data-answer="ш" aria-label="Пропуск 7">у помощи, не про<input type="text" maxlength="1" class="l38-t3-input" data-answer="щ" aria-label="Пропуск 8">у обмана.
+            </div>
+        </div>
+
+        <!-- Строка 5: зашита и защита -->
+        <div class="l38-t3-row">
+            <span class="l38-t3-num">5</span>
+            <div class="l38-t3-text">
+                Дырка за<input type="text" maxlength="1" class="l38-t3-input" data-answer="ш" aria-label="Пропуск 9">ита, требуется за<input type="text" maxlength="1" class="l38-t3-input" data-answer="щ" aria-label="Пропуск 10">ита.
+            </div>
+        </div>
+
+        <!-- Строка 6: плющ и плюш -->
+        <div class="l38-t3-row">
+            <span class="l38-t3-num">6</span>
+            <div class="l38-t3-text">
+                На балконе вьётся плю<input type="text" maxlength="1" class="l38-t3-input" data-answer="щ" aria-label="Пропуск 11">, а на диване мягкий плю<input type="text" maxlength="1" class="l38-t3-input" data-answer="ш" aria-label="Пропуск 12">.
+            </div>
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-3" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task3()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №4: слоговые примеры на звуки [Ш] и [Щ] -->
+<div class="white-card l38-t4-card">
+    <h2 class="card-title">Задание 4. Реши слоговые примеры</h2>
+    <div class="yellow-divider"></div>
+    <p class="card-instruction">
+        Возьми нужный слог из каждого слова по цифре, соедини их и впиши полученное слово. Проверь получившиеся слова !!!
+    </p>
+
+    <!-- Список слоговых примеров -->
+    <div class="l38-t4-list">
+        <!-- Пример 1: 2+3: пишу + сугробы = шубы -->
+        <div class="l38-t4-row">
+            <span class="l38-t4-num">1</span>
+            <span class="l38-t4-formula">2+3:</span>
+            <span class="l38-t4-words">пишу + сугробы =</span>
+            <input type="text" class="l38-t4-input" data-answer="шубы" placeholder="Ответ...">
+        </div>
+
+        <!-- Пример 2: 1+1: каток + шарик = каша -->
+        <div class="l38-t4-row">
+            <span class="l38-t4-num">2</span>
+            <span class="l38-t4-formula">1+1:</span>
+            <span class="l38-t4-words">каток + шарик =</span>
+            <input type="text" class="l38-t4-input" data-answer="каша" placeholder="Ответ...">
+        </div>
+
+        <!-- Пример 3: 1+3: укол + малыши = уши -->
+        <div class="l38-t4-row">
+            <span class="l38-t4-num">3</span>
+            <span class="l38-t4-formula">1+3:</span>
+            <span class="l38-t4-words">укол + малыши =</span>
+            <input type="text" class="l38-t4-input" data-answer="уши" placeholder="Ответ...">
+        </div>
+
+        <!-- Пример 4: 2+2: тащу + рука = щука -->
+        <div class="l38-t4-row">
+            <span class="l38-t4-num">4</span>
+            <span class="l38-t4-formula">2+2:</span>
+            <span class="l38-t4-words">тащу + рука =</span>
+            <input type="text" class="l38-t4-input" data-answer="щука" placeholder="Ответ...">
+        </div>
+
+        <!-- Пример 5: 1+3: щегол + гусёнок = щенок -->
+        <div class="l38-t4-row">
+            <span class="l38-t4-num">5</span>
+            <span class="l38-t4-formula">1+3:</span>
+            <span class="l38-t4-words">щегол + гусёнок =</span>
+            <input type="text" class="l38-t4-input" data-answer="щенок" placeholder="Ответ...">
+        </div>
+
+        <!-- Пример 6: 1+1: розы + щавель = роща -->
+        <div class="l38-t4-row">
+            <span class="l38-t4-num">6</span>
+            <span class="l38-t4-formula">1+1:</span>
+            <span class="l38-t4-words">розы + щавель =</span>
+            <input type="text" class="l38-t4-input" data-answer="роща" placeholder="Ответ...">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-4" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task4()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №5: интерактивное соединение слов в словосочетания -->
+<div class="white-card l38-t5-card">
+    <!-- Заголовок и разделитель карточки -->
+    <h2 class="card-title">Задание 5. Подбери словосочетания</h2>
+    <div class="yellow-divider"></div>
+    <!-- Инструкция к заданию -->
+    <p class="card-instruction">
+        Сначала нажми на слово в <b>левом</b> столбце, затем — на подходящее по смыслу слово в <b>правом</b> столбце. Ниже появятся словосочетания. Нажми «Проверить», чтобы увидеть результат!
+    </p>
+
+    <!-- Группа 1: иллюстрация, левый и правый столбцы слов + список пар -->
+    <div class="l38-t5-group" data-group="1">
+        <!-- Заголовок группы и кнопка сброса -->
+        <div class="l38-t5-group-header">
+            <span class="l38-t5-group-title">1) Первая группа</span>
+            <button type="button" class="l38-t5-reset-btn" onclick="resetL38T5Group(1)">Сбросить</button>
+        </div>
+
+        <!-- Иллюстрация первой группы перед словами -->
+        <div class="l38-t5-img-wrap">
+            <img src="images/lesson-38-5-1.png" class="l38-t5-img" alt="Иллюстрация к первой группе словосочетаний" onerror="this.onerror=null; this.src='lesson-38-5-1.png';">
+        </div>
+
+        <!-- Два столбца слов для соединения кликом -->
+        <div class="l38-t5-match-grid">
+            <!-- Левый столбец группы 1 -->
+            <div class="l38-t5-col">
+                <div class="l38-t5-word l38-t5-left" data-word="вещевой" onclick="selectL38T5Word(this)">вещевой</div>
+                <div class="l38-t5-word l38-t5-left" data-word="старший" onclick="selectL38T5Word(this)">старший</div>
+                <div class="l38-t5-word l38-t5-left" data-word="летающий" onclick="selectL38T5Word(this)">летающий</div>
+                <div class="l38-t5-word l38-t5-left" data-word="чешуйчатая" onclick="selectL38T5Word(this)">чешуйчатая</div>
+                <div class="l38-t5-word l38-t5-left" data-word="страшный" onclick="selectL38T5Word(this)">страшный</div>
+                <div class="l38-t5-word l38-t5-left" data-word="школьная" onclick="selectL38T5Word(this)">школьная</div>
+                <div class="l38-t5-word l38-t5-left" data-word="чирикающий" onclick="selectL38T5Word(this)">чирикающий</div>
+                <div class="l38-t5-word l38-t5-left" data-word="смешные" onclick="selectL38T5Word(this)">смешные</div>
+                <div class="l38-t5-word l38-t5-left" data-word="блестящее" onclick="selectL38T5Word(this)">блестящее</div>
+            </div>
+
+            <!-- Правый столбец группы 1 -->
+            <div class="l38-t5-col">
+                <div class="l38-t5-word l38-t5-right" data-word="шарик" onclick="selectL38T5Word(this)">шарик</div>
+                <div class="l38-t5-word l38-t5-right" data-word="щука" onclick="selectL38T5Word(this)">щука</div>
+                <div class="l38-t5-word l38-t5-right" data-word="хищник" onclick="selectL38T5Word(this)">хищник</div>
+                <div class="l38-t5-word l38-t5-right" data-word="мешок" onclick="selectL38T5Word(this)">мешок</div>
+                <div class="l38-t5-word l38-t5-right" data-word="площадка" onclick="selectL38T5Word(this)">площадка</div>
+                <div class="l38-t5-word l38-t5-right" data-word="товарищ" onclick="selectL38T5Word(this)">товарищ</div>
+                <div class="l38-t5-word l38-t5-right" data-word="щенки" onclick="selectL38T5Word(this)">щенки</div>
+                <div class="l38-t5-word l38-t5-right" data-word="окошко" onclick="selectL38T5Word(this)">окошко</div>
+                <div class="l38-t5-word l38-t5-right" data-word="воробышек" onclick="selectL38T5Word(this)">воробышек</div>
+            </div>
+        </div>
+
+        <!-- Список составленных словосочетаний группы 1 -->
+        <div class="l38-t5-pairs-box">
+            <div class="l38-t5-pairs-title">Составленные словосочетания:</div>
+            <div class="l38-t5-pairs-list" id="l38-t5-pairs-1"></div>
+        </div>
+    </div>
+
+    <!-- Группа 2: иллюстрация, левый и правый столбцы слов + список пар -->
+    <div class="l38-t5-group" data-group="2">
+        <!-- Заголовок группы и кнопка сброса -->
+        <div class="l38-t5-group-header">
+            <span class="l38-t5-group-title">2) Вторая группа</span>
+            <button type="button" class="l38-t5-reset-btn" onclick="resetL38T5Group(2)">Сбросить</button>
+        </div>
+
+        <!-- Иллюстрация второй группы перед словами -->
+        <div class="l38-t5-img-wrap">
+            <img src="images/lesson-38-5-2.png" class="l38-t5-img" alt="Иллюстрация ко второй группе словосочетаний" onerror="this.onerror=null; this.src='lesson-38-5-2.png';">
+        </div>
+
+        <!-- Два столбца слов для соединения кликом -->
+        <div class="l38-t5-match-grid">
+            <!-- Левый столбец группы 2 -->
+            <div class="l38-t5-col">
+                <div class="l38-t5-word l38-t5-left" data-word="волшебный" onclick="selectL38T5Word(this)">волшебный</div>
+                <div class="l38-t5-word l38-t5-left" data-word="шустрые" onclick="selectL38T5Word(this)">шустрые</div>
+                <div class="l38-t5-word l38-t5-left" data-word="кричащий" onclick="selectL38T5Word(this)">кричащий</div>
+                <div class="l38-t5-word l38-t5-left" data-word="очищенная" onclick="selectL38T5Word(this)">очищенная</div>
+                <div class="l38-t5-word l38-t5-left" data-word="тушёные" onclick="selectL38T5Word(this)">тушёные</div>
+                <div class="l38-t5-word l38-t5-left" data-word="сушёный" onclick="selectL38T5Word(this)">сушёный</div>
+                <div class="l38-t5-word l38-t5-left" data-word="шикарный" onclick="selectL38T5Word(this)">шикарный</div>
+                <div class="l38-t5-word l38-t5-left" data-word="шершавые" onclick="selectL38T5Word(this)">шершавые</div>
+                <div class="l38-t5-word l38-t5-left" data-word="широкая" onclick="selectL38T5Word(this)">широкая</div>
+            </div>
+
+            <!-- Правый столбец группы 2 -->
+            <div class="l38-t5-col">
+                <div class="l38-t5-word l38-t5-right" data-word="малыш" onclick="selectL38T5Word(this)">малыш</div>
+                <div class="l38-t5-word l38-t5-right" data-word="дощечка" onclick="selectL38T5Word(this)">дощечка</div>
+                <div class="l38-t5-word l38-t5-right" data-word="щавель" onclick="selectL38T5Word(this)">щавель</div>
+                <div class="l38-t5-word l38-t5-right" data-word="плащ" onclick="selectL38T5Word(this)">плащ</div>
+                <div class="l38-t5-word l38-t5-right" data-word="щепки" onclick="selectL38T5Word(this)">щепки</div>
+                <div class="l38-t5-word l38-t5-right" data-word="овощи" onclick="selectL38T5Word(this)">овощи</div>
+                <div class="l38-t5-word l38-t5-right" data-word="ящерицы" onclick="selectL38T5Word(this)">ящерицы</div>
+                <div class="l38-t5-word l38-t5-right" data-word="картошка" onclick="selectL38T5Word(this)">картошка</div>
+                <div class="l38-t5-word l38-t5-right" data-word="ящик" onclick="selectL38T5Word(this)">ящик</div>
+            </div>
+        </div>
+
+        <!-- Список составленных словосочетаний группы 2 -->
+        <div class="l38-t5-pairs-box">
+            <div class="l38-t5-pairs-title">Составленные словосочетания:</div>
+            <div class="l38-t5-pairs-list" id="l38-t5-pairs-2"></div>
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-5" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task5()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка задания № 6: поиск букв Ш и Щ на картинке -->
+<div class="white-card l38-t6-card">
+    <!-- Заголовок и жёлтый разделитель -->
+    <h2 class="card-title">Задание 6. Найди буквы Ш и Щ</h2>
+    <div class="yellow-divider"></div>
+    <!-- Инструкция для ребёнка -->
+    <p class="card-instruction">
+        Внимательно рассмотри картинку, посчитай, сколько на ней спряталось букв <b>Щ</b> и сколько букв <b>Ш</b>, и впиши числа в окошки ниже.
+    </p>
+
+    <!-- Единый блок с иллюстрацией -->
+    <div class="l38-t6-img-wrap">
+        <img src="images/lesson-38-6.jpeg" class="l38-t6-img" alt="Найди буквы Ш и Щ на картинке" onerror="this.onerror=null; this.src='image_46d3c3.jpg';">
+    </div>
+
+    <!-- Поля ввода количества найденных букв Щ и Ш -->
+    <div class="l38-t6-inputs-grid">
+        <!-- Поле для буквы Щ -->
+        <div class="l38-t6-input-card">
+            <label for="l38-t6-shch" class="l38-t6-label">Букв <span class="l38-t6-shch">Щ</span>:</label>
+            <input type="number" id="l38-t6-shch" min="0" class="l38-t6-input" data-answer="5" placeholder="0">
+        </div>
+
+        <!-- Поле для буквы Ш -->
+        <div class="l38-t6-input-card">
+            <label for="l38-t6-sh" class="l38-t6-label">Букв <span class="l38-t6-sh">Ш</span>:</label>
+            <input type="number" id="l38-t6-sh" min="0" class="l38-t6-input" data-answer="5" placeholder="0">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-6" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task6()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №7: кроссворд слева, подсказки справа -->
+<div class="white-card l38-t7-card">
+    <!-- Заголовок и жёлтый разделитель карточки -->
+    <h2 class="card-title">Задание 7. Разгадай кроссворд</h2>
+    <div class="yellow-divider"></div>
+    <!-- Инструкция для ребёнка -->
+    <p class="card-instruction">
+        Прочитай подсказки справа и впиши буквы в бледно-голубые клетки кроссворда слева. Нажми «Проверить», чтобы увидеть результат!
+    </p>
+
+    <!-- Контейнер двухколоночного макета: кроссворд слева, задания справа -->
+    <div class="l38-t7-layout">
+        <!-- Левая колонка: сетка кроссворда 7x12 -->
+        <div class="l38-t7-grid-wrap">
+            <div class="l38-t7-grid" id="l38-t7-grid">
+                <!-- Строка 0: 2. Л Е Ш И Й -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><span class="l38-t7-num">2</span><input type="text" maxlength="1" class="l38-t7-input" data-answer="л"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="е"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="ш"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="и"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="й"></div>
+
+                <!-- Строка 1: 1. Ш и пересечение с 2. лещ (Е) -->
+                <div class="l38-t7-cell"><span class="l38-t7-num">1</span><input type="text" maxlength="1" class="l38-t7-input" data-answer="ш"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="е"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 2: 3. Т О Щ И Й (пересечения с 1. шторы и 4. ищейка) -->
+                <div class="l38-t7-cell"><span class="l38-t7-num">3</span><input type="text" maxlength="1" class="l38-t7-input" data-answer="т"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="о"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="щ"></div>
+                <div class="l38-t7-cell"><span class="l38-t7-num">4</span><input type="text" maxlength="1" class="l38-t7-input" data-answer="и"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="й"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 3: О и Щ -->
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="о"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="щ"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 4: Р и Е -->
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="р"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="е"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 5: Ы, Й и 6. Щ (сдвинуто в 6-й столбец / индекс 5) -->
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="ы"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="й"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><span class="l38-t7-num">6</span><input type="text" maxlength="1" class="l38-t7-input" data-answer="щ"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 6: К (ищейка) и Е (щеколда) -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="к"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="е"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 7: 5. Ш А Ш К И (пересечение с 4. ищейка и 6. щеколда) -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><span class="l38-t7-num">5</span><input type="text" maxlength="1" class="l38-t7-input" data-answer="ш"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="а"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="ш"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="к"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="и"></div>
+
+                <!-- Строка 8: О (щеколда) -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="о"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 9: Л (щеколда) -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="л"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 10: Д (щеколда) -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="д"></div>
+                <div class="l38-t7-cell empty"></div>
+
+                <!-- Строка 11: А (щеколда) -->
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell empty"></div>
+                <div class="l38-t7-cell"><input type="text" maxlength="1" class="l38-t7-input" data-answer="а"></div>
+                <div class="l38-t7-cell empty"></div>
+            </div>
+        </div>
+
+        <!-- Правая колонка: картинка 1:1 и задания (подсказки по горизонтали и вертикали) -->
+        <div class="l38-t7-clues">
+            <!-- Квадратная иллюстрация 1:1 перед блоком подсказок -->
+            <div class="l38-t7-img-box">
+                <img src="images/lesson-36-7.png" class="l38-t7-img" alt="Леший, ищейка и шашки у избушки" onerror="this.onerror=null; this.src='lesson-36-7.png';">
+            </div>
+
+            <!-- Подсказки по горизонтали -->
+            <div class="l38-t7-clue-box">
+                <div class="l38-t7-clue-title">По горизонтали</div>
+                <p class="l38-t7-clue-item"><b>2.</b> Сказочный герой, живущий в лесу.</p>
+                <p class="l38-t7-clue-item"><b>3.</b> Как иначе можно назвать худого человека.</p>
+                <p class="l38-t7-clue-item"><b>5.</b> Настольная игра.</p>
+            </div>
+
+            <!-- Подсказки по вертикали -->
+            <div class="l38-t7-clue-box">
+                <div class="l38-t7-clue-title">По вертикали</div>
+                <p class="l38-t7-clue-item"><b>1.</b> Что вешают на окна.</p>
+                <p class="l38-t7-clue-item"><b>2.</b> Речная рыба.</p>
+                <p class="l38-t7-clue-item"><b>4.</b> Собака на разыскной службе.</p>
+                <p class="l38-t7-clue-item"><b>6.</b> На что закрывают дверь.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-7" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task7()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №8: чтение рассказа «Помощник» и ответы на вопросы -->
+<div class="white-card l38-t8-card">
+    <!-- Заголовок и жёлтый разделитель карточки -->
+    <h2 class="card-title">Задание 8. Прочитай рассказ и ответь на вопросы</h2>
+    <div class="yellow-divider"></div>
+    <!-- Инструкция к заданию -->
+    <p class="card-instruction">
+        Прочитай рассказ, рассмотри картинку и ответь на каждый вопрос полным ответом в каждом окошке.
+    </p>
+
+    <!-- Блок 1: текст рассказа «Помощник» -->
+    <div class="l38-t8-story-box">
+        <h3 class="l38-t8-story-title">Помощник</h3>
+        <p class="l38-t8-story-text">
+            Яша бежал из школы домой. Мороз щипал его за щёки и нос. Сразу Яша забежал в сарай, притащил дров, набрал щепок. В помещении он быстро скинул вещи и помог маме затопить камин. Вскоре весело затрещали щепки и дрова, в комнате стало ещё теплее.
+        </p>
+        <p class="l38-t8-story-text">
+            Мама попросила Яшу собрать оставшиеся щепки щёткой. А сама стала наливать щи из щавеля, накрывать стол.
+        </p>
+    </div>
+
+    <!-- Блок 2: иллюстрация к рассказу -->
+    <div class="l38-t8-img-wrap">
+        <img src="images/lesson-38-8.png" class="l38-t8-img" alt="Яша несёт дрова к крыльцу дома" onerror="this.onerror=null; this.src='image_474b08.jpg';">
+    </div>
+
+    <!-- Блок 3: вопросы и поля ввода ответов под каждым вопросом -->
+    <div class="l38-t8-questions">
+        <!-- Вопрос 1 -->
+        <div class="l38-t8-q-item">
+            <label for="l38-t8-q1" class="l38-t8-q-label">1) Почему у Яши щипало щёки и нос?</label>
+            <input type="text" id="l38-t8-q1" class="l38-t8-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 2 -->
+        <div class="l38-t8-q-item">
+            <label for="l38-t8-q2" class="l38-t8-q-label">2) Зачем Яша забежал в сарай?</label>
+            <input type="text" id="l38-t8-q2" class="l38-t8-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 3 -->
+        <div class="l38-t8-q-item">
+            <label for="l38-t8-q3" class="l38-t8-q-label">3) Что сделал Яша в помещении?</label>
+            <input type="text" id="l38-t8-q3" class="l38-t8-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 4 -->
+        <div class="l38-t8-q-item">
+            <label for="l38-t8-q4" class="l38-t8-q-label">4) Что затрещало в камине?</label>
+            <input type="text" id="l38-t8-q4" class="l38-t8-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 5 -->
+        <div class="l38-t8-q-item">
+            <label for="l38-t8-q5" class="l38-t8-q-label">5) О чём мама попросила Яшу?</label>
+            <input type="text" id="l38-t8-q5" class="l38-t8-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 6 -->
+        <div class="l38-t8-q-item">
+            <label for="l38-t8-q6" class="l38-t8-q-label">6) Что стала делать мама?</label>
+            <input type="text" id="l38-t8-q6" class="l38-t8-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-8" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task8()">Проверить</button>
+    </div>
+</div>
+
+<!-- Карточка Задания №9: чтение рассказа «Миша и щеглёнок» и ответы на вопросы -->
+<div class="white-card l38-t9-card">
+    <!-- Заголовок и жёлтый разделитель карточки -->
+    <h2 class="card-title">Задание 9. Прочитай рассказ и ответь на вопросы</h2>
+    <div class="yellow-divider"></div>
+    <!-- Инструкция к заданию -->
+    <p class="card-instruction">
+        Прочитай рассказ, рассмотри картинку и ответь на каждый вопрос полным ответом.
+    </p>
+
+    <!-- Блок 1: текст рассказа «Миша и щеглёнок» -->
+    <div class="l38-t9-story-box">
+        <h3 class="l38-t9-story-title">Миша и щеглёнок</h3>
+        <p class="l38-t9-story-text">
+            Однажды Миша гулял на детской площадке и услышал, как кто-то пищит в кустах. Это пищал маленький тощий щеглёнок. Он, видно, выпал из гнезда.
+        </p>
+        <p class="l38-t9-story-text">
+            Миша отнёс щеглёнка домой. Там щеглёнок осмелел и стал скакать с вещи на вещь: со стола на щётку, со щётки на плющ на окне. Щеглёнок остался жить у Миши.
+        </p>
+        <p class="l38-t9-story-text">
+            По утрам щеглёнок будил Мишу своим щёлканьем и щебетом. Миша давал ему пищу: щепотку семян и немного овощей. Щеглёнок съедал угощение, а потом летел к окну, садился на плющ и таращился на площадь.
+        </p>
+    </div>
+
+    <!-- Блок 2: иллюстрация к рассказу -->
+    <div class="l38-t9-img-wrap">
+        <img src="images/lesson-38-9.png" class="l38-t9-img" alt="Щеглёнок на плюще у окна" onerror="this.onerror=null; this.src='image_47a1e3.jpg';">
+    </div>
+
+    <!-- Блок 3: вопросы и поля ввода ответов под каждым вопросом -->
+    <div class="l38-t9-questions">
+        <!-- Вопрос 1 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q1" class="l38-t9-q-label">1) Где гулял Миша?</label>
+            <input type="text" id="l38-t9-q1" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 2 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q2" class="l38-t9-q-label">2) Кто пищал в кустах?</label>
+            <input type="text" id="l38-t9-q2" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 3 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q3" class="l38-t9-q-label">3) Куда Миша отнёс щеглёнка?</label>
+            <input type="text" id="l38-t9-q3" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 4 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q4" class="l38-t9-q-label">4) Что стал делать щеглёнок, когда осмелел?</label>
+            <input type="text" id="l38-t9-q4" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 5 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q5" class="l38-t9-q-label">5) Как щеглёнок будил Мишу по утрам?</label>
+            <input type="text" id="l38-t9-q5" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 6 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q6" class="l38-t9-q-label">6) Какую пищу давал Миша щеглёнку?</label>
+            <input type="text" id="l38-t9-q6" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+
+        <!-- Вопрос 7 -->
+        <div class="l38-t9-q-item">
+            <label for="l38-t9-q7" class="l38-t9-q-label">7) Что делал щеглёнок после угощения?</label>
+            <input type="text" id="l38-t9-q7" class="l38-t9-input" placeholder="Напиши ответ (минимум 2 слова)...">
+        </div>
+    </div>
+
+    <!-- Блок вывода результата проверки -->
+    <div id="res-38-9" class="result-text"></div>
+
+    <!-- Кнопка проверки задания -->
+    <div class="btn-box">
+        <button class="orange-check-btn" onclick="checkL38Task9()">Проверить</button>
+    </div>
+</div>
+
+<!-- Фиксированная гирлянда из новогодних шаров (красный, белый, синий) в левом углу экрана -->
+<div class="l38-ornaments" aria-hidden="true">
+    <!-- Ниточка и красный шар -->
+    <div class="l38-ornament l38-ornament-1">
+        <span class="l38-ornament-string"></span>
+        <svg class="l38-ornament-svg" viewBox="0 0 64 86" width="64" height="86">
+            <!-- Петелька и колпачок вплотную к шару -->
+            <circle cx="32" cy="6" r="3.5" fill="none" stroke="#d4af37" stroke-width="2.2" />
+            <rect x="26" y="9" width="12" height="7" rx="2" fill="#d4af37" />
+            <!-- Тело красного шара -->
+            <circle cx="32" cy="48" r="32" fill="#e53935" />
+            <!-- Блик -->
+            <ellipse cx="21" cy="36" rx="7" ry="12" transform="rotate(-22 21 36)" fill="#ffffff" fill-opacity="0.35" />
+            <!-- Декоративная полоса -->
+            <path d="M 5 47 Q 32 58 59 47" fill="none" stroke="#ffd54f" stroke-width="3" />
+        </svg>
+    </div>
+
+    <!-- Ниточка и белый шар -->
+    <div class="l38-ornament l38-ornament-2">
+        <span class="l38-ornament-string"></span>
+        <svg class="l38-ornament-svg" viewBox="0 0 64 82" width="64" height="82">
+            <!-- Петелька и колпачок вплотную к шару -->
+            <circle cx="32" cy="6" r="3.5" fill="none" stroke="#d4af37" stroke-width="2.2" />
+            <rect x="26" y="9" width="12" height="7" rx="2" fill="#d4af37" />
+            <!-- Тело белого шара с лёгким контуром для читаемости на белом -->
+            <circle cx="32" cy="46" r="30" fill="#ffffff" stroke="#cfd8dc" stroke-width="2" />
+            <!-- Блик -->
+            <ellipse cx="22" cy="35" rx="6" ry="11" transform="rotate(-20 22 35)" fill="#e3f2fd" fill-opacity="0.85" />
+            <!-- Декоративное кольцо -->
+            <circle cx="32" cy="48" r="8" fill="none" stroke="#90caf9" stroke-width="2.5" />
+        </svg>
+    </div>
+
+    <!-- Ниточка и синий шар -->
+    <div class="l38-ornament l38-ornament-3">
+        <span class="l38-ornament-string"></span>
+        <svg class="l38-ornament-svg" viewBox="0 0 64 74" width="64" height="74">
+            <!-- Петелька и колпачок вплотную к шару -->
+            <circle cx="32" cy="6" r="3.5" fill="none" stroke="#d4af37" stroke-width="2.2" />
+            <rect x="26" y="9" width="12" height="7" rx="2" fill="#d4af37" />
+            <!-- Тело синего шара -->
+            <circle cx="32" cy="42" r="26" fill="#1e88e5" />
+            <!-- Блик -->
+            <ellipse cx="23" cy="32" rx="6" ry="10" transform="rotate(-22 23 32)" fill="#ffffff" fill-opacity="0.35" />
+        </svg>
+    </div>
+</div>
+
+<!-- Фиксированная анимация Деда Мороза в правом нижнем углу экрана -->
+<div class="l38-santa-corner" aria-hidden="true">
+    <!-- Зацикленный GIF-анимационный персонаж -->
+    <img src="images/Animation.gif" class="l38-santa-gif" alt="Анимированный Дед Мороз с синим мешком" onerror="this.onerror=null; this.src='Анимированный Дед Мороз с синим мешком.gif';">
+</div>
+
+
+
+
+
+<!-- Финалочка -->
+</div>
+<script src="lesson-38.js"></script>
+</body>
+</html>
